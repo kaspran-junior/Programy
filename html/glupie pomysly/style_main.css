@@ -1,0 +1,36 @@
+#h1{
+    color:#2a9c9c;
+    font-family: cursive;
+    font-weight: 100;
+    font-size: 100px;;
+}
+
+#a1{
+    color:chartreuse;
+    font-size: 50px;
+}
+
+#a2{
+    color:#fbff00;
+    font-size: 50px;
+}
+
+#a3{
+    color:#ffb700;
+    font-size: 50px;
+}
+
+#a4{
+    color:#ff8200;
+    font-size: 50px;
+}
+
+#a5{
+    color: #e91212;
+    font-size: 50px;
+}
+
+.a_menu{
+    font-size: 50px;
+    color:red;
+}

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="920.0" prefWidth="1268.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.Controller_ust">
+    <children>
+        <SplitPane dividerPositions="0.1966824644549763" prefHeight="920.0" prefWidth="1268.0">
+            <items>
+                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+                    <children>
+                        <Button fx:id="dod_wyd" mnemonicParsing="false" prefHeight="184.0" prefWidth="246.0" text="Dodaj wydatek" />
+                        <Button layoutY="551.0" mnemonicParsing="false" prefHeight="184.0" prefWidth="246.0" text="Ustawienia" />
+                        <Button layoutY="735.0" mnemonicParsing="false" prefHeight="184.0" prefWidth="246.0" text="wyloguj" />
+                        <Button layoutY="184.0" mnemonicParsing="false" prefHeight="184.0" prefWidth="246.0" text="Dodaj wpływ" />
+                        <Button layoutY="367.0" mnemonicParsing="false" prefHeight="184.0" prefWidth="246.0" text="Wyświetl tranzakcje" />
+                    </children>
+                </AnchorPane>
+                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+                    <children>
+                        <Label alignment="TOP_CENTER" layoutX="21.0" layoutY="14.0" prefHeight="68.0" prefWidth="486.0" text="Ustawienia" textAlignment="CENTER">
+                            <font>
+                                <Font size="40.0" />
+                            </font>
+                        </Label>
+                        <Label fx:id="lab_dod_wyd" alignment="BOTTOM_CENTER" layoutX="337.0" layoutY="786.0" prefHeight="117.0" prefWidth="340.0">
+                            <font>
+                                <Font size="30.0" />
+                            </font>
+                        </Label>
+                        <TitledPane animated="false" collapsible="false" layoutX="61.0" layoutY="82.0" prefHeight="829.0" prefWidth="406.0" text="Reset i kalibracja">
+                            <content>
+                                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                           <children>
+                              <TextField fx:id="txt_pli_ust" layoutX="22.0" layoutY="25.0" prefHeight="68.0" prefWidth="371.0" promptText="PLIK">
+                                 <font>
+                                    <Font size="41.0" />
+                                 </font>
+                              </TextField>
+                              <TextArea layoutX="22.0" layoutY="138.0" prefHeight="184.0" prefWidth="360.0" text="Ten plik ma specyficznę strukturę. &#10;Edycja bez doświadczenia grozi &#10;zepsuciem systemu plików. &#10;Aby naprawić system plików konieczne &#10;jest zrestowanie całego systemu." editable="false">
+                                 <font>
+                                    <Font size="18.0" />
+                                 </font>
+                              </TextArea>
+                              <Button layoutX="22.0" layoutY="503.0" mnemonicParsing="false" onAction="#anull" prefHeight="88.0" prefWidth="172.0" text="Anuluj" />
+                              <Button fx:id="but_zapp_ust" layoutX="221.0" layoutY="503.0" mnemonicParsing="false" onAction="#zapp" prefHeight="88.0" prefWidth="172.0" text="Zapisz" />
+                              <Label fx:id="lab_inf_ust" layoutX="24.0" layoutY="357.0" prefHeight="68.0" prefWidth="356.0" />
+                           </children></AnchorPane>
+                            </content>
+                            <font>
+                                <Font size="30.0" />
+                            </font>
+                        </TitledPane>
+                        <TitledPane animated="false" collapsible="false" disable="true" layoutX="547.0" layoutY="82.0" prefHeight="829.0" prefWidth="406.0" text="Konto">
+                            <content>
+                                <AnchorPane disable="true" minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                                    <children>
+                                        <Button disable="true" layoutX="17.0" layoutY="63.0" mnemonicParsing="false" prefHeight="123.0" prefWidth="370.0" text="Zmiana hasła">
+                                            <font>
+                                                <Font size="31.0" />
+                                            </font>
+                                        </Button>
+                                        <Button disable="true" layoutX="17.0" layoutY="565.0" mnemonicParsing="false" prefHeight="123.0" prefWidth="370.0" text="Usuń konto">
+                                            <font>
+                                                <Font size="31.0" />
+                                            </font>
+                                        </Button>
+                                        <Button disable="true" layoutX="17.0" layoutY="293.0" mnemonicParsing="false" prefHeight="123.0" prefWidth="370.0" text="Pytaj o hasło" textAlignment="CENTER">
+                                            <font>
+                                                <Font size="31.0" />
+                                            </font>
+                                        </Button>
+                                    </children></AnchorPane>
+                            </content>
+                            <font>
+                                <Font size="30.0" />
+                            </font>
+                        </TitledPane>
+                        <Button disable="true" layoutX="547.0" layoutY="14.0" mnemonicParsing="false" onAction="#zap" prefHeight="68.0" prefWidth="195.0" text="Zapisz">
+                            <font>
+                                <Font size="31.0" />
+                            </font>
+                        </Button>
+                        <Button disable="true" layoutX="758.0" layoutY="14.0" mnemonicParsing="false" onAction="#an" prefHeight="68.0" prefWidth="195.0" text="Anuluj">
+                            <font>
+                                <Font size="31.0" />
+                            </font>
+                        </Button>
+                    </children>
+                </AnchorPane>
+            </items>
+        </SplitPane>
+    </children>
+</AnchorPane>

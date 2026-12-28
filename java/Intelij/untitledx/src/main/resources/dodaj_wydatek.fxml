@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="920.0" prefWidth="1268.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.Controller_dod_wdt">
+    <children>
+        <SplitPane dividerPositions="0.1966824644549763" prefHeight="920.0" prefWidth="1268.0">
+            <items>
+                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+                    <children>
+                        <Button fx:id="dod_wyd" mnemonicParsing="false" prefHeight="184.0" prefWidth="246.0" text="Dodaj wydatek" />
+                        <Button layoutY="551.0" mnemonicParsing="false" prefHeight="184.0" prefWidth="246.0" text="Ustawienia" />
+                        <Button layoutY="735.0" mnemonicParsing="false" prefHeight="184.0" prefWidth="246.0" text="wyloguj" />
+                        <Button layoutY="184.0" mnemonicParsing="false"  prefHeight="184.0" prefWidth="246.0" text="Dodaj wpływ" />
+                        <Button layoutY="367.0" mnemonicParsing="false" prefHeight="184.0" prefWidth="246.0" text="Wyświetl tranzakcje" />
+                    </children>
+                </AnchorPane>
+                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+                    <children>
+                        <Label alignment="TOP_CENTER" layoutX="264.0" layoutY="14.0" prefHeight="68.0" prefWidth="486.0" text="Dodaj wydatek" textAlignment="CENTER">
+                            <font>
+                                <Font size="40.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="txt_kwo_dod_wyd" layoutX="124.0" layoutY="140.0" prefHeight="80.0" prefWidth="383.0" promptText="KWOTA">
+                            <font>
+                                <Font size="37.0" />
+                            </font>
+                        </TextField>
+                        <TextField fx:id="txt_ops_dod_wyd" layoutX="124.0" layoutY="311.0" prefHeight="80.0" prefWidth="383.0" promptText="OPIS">
+                            <font>
+                                <Font size="37.0" />
+                            </font>
+                        </TextField>
+                        <TextField fx:id="txt_dat_dod_wyd" layoutX="124.0" layoutY="474.0" prefHeight="80.0" prefWidth="383.0" promptText="DATA(RRRR-MM-DD)">
+                            <font>
+                                <Font size="37.0" />
+                            </font>
+                        </TextField>
+                        <CheckBox fx:id="che_dat_dod_wyd" layoutX="678.0" layoutY="480.0" mnemonicParsing="false" prefHeight="68.0" prefWidth="246.0" text="Dzisiejsza">
+                            <font>
+                                <Font size="37.0" />
+                            </font>
+                        </CheckBox>
+                        <Button fx:id="but_dod_dod_wyd" layoutX="580.0" layoutY="656.0" mnemonicParsing="false" onAction="#dodaj_wyd" prefHeight="85.0" prefWidth="197.0" text="DODAJ">
+                            <font>
+                                <Font name="System Bold" size="37.0" />
+                            </font>
+                        </Button>
+                        <Label fx:id="lab_dod_wyd" alignment="BOTTOM_CENTER" layoutX="337.0" layoutY="786.0" prefHeight="117.0" prefWidth="340.0">
+                            <font>
+                                <Font size="30.0" />
+                            </font>
+                        </Label>
+                  <Button fx:id="but_dod_dod_wyd_c" layoutX="166.0" layoutY="656.0" mnemonicParsing="false" onAction="#dodaj_wyd_c" prefHeight="85.0" prefWidth="197.0" text="ANULUJ">
+                     <font>
+                        <Font name="System Bold" size="37.0" />
+                     </font>
+                  </Button>
+                    </children>
+                </AnchorPane>
+            </items>
+        </SplitPane>
+    </children>
+</AnchorPane>

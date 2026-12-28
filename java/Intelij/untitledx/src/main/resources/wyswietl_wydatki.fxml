@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="920.0" prefWidth="1268.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.Controller_wys_wyd">
+    <children>
+        <SplitPane dividerPositions="0.1966824644549763" prefHeight="920.0" prefWidth="1268.0">
+            <items>
+                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+                    <children>
+                        <Button fx:id="dod_wyd" mnemonicParsing="false" prefHeight="184.0" prefWidth="246.0" text="Dodaj wydatek" />
+                        <Button layoutY="551.0" mnemonicParsing="false" prefHeight="184.0" prefWidth="246.0" text="Ustawienia" />
+                        <Button layoutY="735.0" mnemonicParsing="false" prefHeight="184.0" prefWidth="246.0" text="wyloguj" />
+                        <Button layoutY="184.0" mnemonicParsing="false" prefHeight="184.0" prefWidth="246.0" text="Dodaj wpływ" />
+                        <Button layoutY="367.0" mnemonicParsing="false" prefHeight="184.0" prefWidth="246.0" text="Wyświetl tranzakcje" />
+                    </children>
+                </AnchorPane>
+                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+                    <children>
+                        <Label alignment="TOP_CENTER" layoutX="111.0" layoutY="30.0" prefHeight="68.0" prefWidth="486.0" text="Wyświetl tanzakcje" textAlignment="CENTER">
+                            <font>
+                                <Font size="40.0" />
+                            </font>
+                        </Label>
+                        <TextArea fx:id="txt_wyd_wys_wyd" editable="false" layoutX="122.0" layoutY="150.0" prefHeight="709.0" prefWidth="433.0" />
+                  <Button fx:id="but_wys_wys_wtd" layoutX="547.0" layoutY="29.0" mnemonicParsing="false" onAction="#wyswietl" prefHeight="71.0" prefWidth="225.0" text="WYŚWIETL">
+                     <font>
+                        <Font size="34.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="but_wys_wys_wtd_c" layoutX="803.0" layoutY="30.0" mnemonicParsing="false" onAction="#wyswietl_c" prefHeight="71.0" prefWidth="181.0" text="WYJDŹ">
+                     <font>
+                        <Font size="34.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="but_sal_wts_wyd" layoutX="618.0" layoutY="150.0" mnemonicParsing="false" onAction="#wys_sal" prefHeight="117.0" prefWidth="340.0" text="WYŚWIETL SALDO">
+                     <font>
+                        <Font size="34.0" />
+                     </font>
+                  </Button>
+                  <TextField fx:id="txt_sal_wys_wtd" editable="false" layoutX="623.0" layoutY="308.0" prefHeight="92.0" prefWidth="340.0" promptText="TWOJE SALDO">
+                     <font>
+                        <Font size="44.0" />
+                     </font>
+                  </TextField>
+                  <Button layoutX="663.0" layoutY="470.0" mnemonicParsing="false" onAction="#wyczysc" prefHeight="69.0" prefWidth="281.0" text="Wyczyść rejestr">
+                     <font>
+                        <Font size="32.0" />
+                     </font>
+                  </Button>
+                    </children>
+                </AnchorPane>
+            </items>
+        </SplitPane>
+    </children>
+</AnchorPane>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="920.0" prefWidth="1268.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.Controller">
+   <children>
+      <SplitPane dividerPositions="0.1966824644549763" prefHeight="920.0" prefWidth="1268.0">
+        <items>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+               <children>
+                  <Button fx:id="dod_wyd" mnemonicParsing="false" onAction="#dodaj_wydatek" prefHeight="184.0" prefWidth="246.0" text="Dodaj wydatek" />
+                  <Button layoutY="551.0" mnemonicParsing="false" onAction="#ustaw" prefHeight="184.0" prefWidth="246.0" text="Ustawienia" />
+                  <Button layoutY="735.0" mnemonicParsing="false" onAction="#wylog" prefHeight="184.0" prefWidth="246.0" text="wyloguj" />
+                  <Button layoutY="184.0" mnemonicParsing="false" onAction="#dodaj_wplyw" prefHeight="184.0" prefWidth="246.0" text="Dodaj wpływ" />
+                  <Button layoutY="367.0" mnemonicParsing="false" onAction="#wyswietl_wyd" prefHeight="184.0" prefWidth="246.0" text="Wyświetl tranzakcje" />
+               </children>
+            </AnchorPane>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0" />
+        </items>
+      </SplitPane>
+   </children>
+</AnchorPane>

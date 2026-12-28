@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="phoenix-pro.css">
+</head>
+<body>
+    <!-- Progress Indicator -->
+    <div class="progress-container phcode-no-lp-edit ">
+        <div class="progress-indicator">
+            <div class="progress-dot" data-section="2">
+                <span class="dot-number">1</span>
+            </div>
+            <div class="progress-line"></div>
+            <div class="progress-dot" data-section="3">
+                <span class="dot-number">2</span>
+            </div>
+            <div class="progress-line"></div>
+            <div class="progress-dot" data-section="4">
+                <span class="dot-number">3</span>
+            </div>
+            <div class="progress-line"></div>
+            <div class="progress-dot" data-section="5">
+                <span class="dot-number">4</span>
+            </div>
+            <div class="progress-line"></div>
+            <div class="progress-dot" data-section="6">
+                <span class="dot-number">5</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="game-container phcode-no-lp-edit-this">
+        <!-- Section 1: What is Live Preview Editing -->
+        <div class="paper-card section active phcode-no-lp-edit" id="section-1" data-section="1" style="display: none;">
+            <div class="section-header ">
+                <h2 class="section-title">Edytuj w podglądzie na żywo</h2>
+                <p class="section-subtitle">Edytuj stronę wizualnie -&nbsp; <b>Twój kod HTML aktualizuje się natychmiast</b></p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-item">
+                    <img src="images/editText.png" alt="Edit Text">
+                </div>
+                <div class="feature-item">
+                    <img src="images/imageLib.svg" alt="Image Library">
+                </div>
+                <div class="feature-item">
+                    <img src="images/drahNDrop.png" alt="Drag and Drop">
+                </div>
+                <div class="feature-item">
+                    <img src="images/layoutRulers.png" alt="Layout Rulers">
+                </div>
+            </div>
+
+            <div class="get-started-container phcode-no-lp-edit phcode-dismiss-lp-edit">
+                <button class="get-started-button" id="get-started-button">
+                    <span>Rozpocznij</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Section 2: Live Preview Edit -->
+        <div class="paper-card section phcode-no-lp-edit-this" id="section-2" data-section="2">
+            <div class="section-header phcode-no-lp-edit">
+                <h2 class="section-title">Edytuj tekst</h2>
+                <p class="section-subtitle">Kliknij dwukrotnie, aby edytować tekst poniżej i wpisać swoje imię</p>
+            </div>
+
+            <div class="playground phcode-no-lp-edit-this">
+                <div class="editable-container">
+                    <span id="editable-name" class="editable-text">Witaj ___</span>
+                </div>
+            </div>
+
+            <div class="success-message phcode-no-lp-edit" id="success-message">
+                <span class="success-icon">←</span>
+                <p id="success-message-text">Twoja edycja zaktualizowała kod — cofnij za pomocą <span id="undo-shortcut"></span>, ponów za pomocą <span id="redo-shortcut"></span>.</p>
+            </div>
+
+            <div class="slide-controls phcode-no-lp-edit"></div>
+
+            <div class="hint-content-inline phcode-no-lp-edit" data-section="2">
+                <p style="margin-bottom: 12px; font-weight: 600; color: var(--text-primary);">Aby ukończyć to zadanie:</p>
+                <ol>
+                    <li>Kliknij dwukrotnie tekst &quot;Witaj ___&quot;</li>
+                    <li>Zastąp podkreślenia swoim imieniem</li>
+                    <li>Naciśnij Enter lub kliknij na zewnątrz, aby zastosować zmiany</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Section 3: Change Images Live -->
+        <div class="paper-card section phcode-no-lp-edit-this" id="section-3" data-section="3">
+            <div class="section-header phcode-no-lp-edit">
+                <h2 class="section-title">Zmieniaj obrazy na żywo</h2>
+                <p class="section-subtitle">Kliknij obrazek poniżej, aby zastąpić go wybranym z Biblioteki obrazów.</p>
+            </div>
+
+            <div class="playground phcode-no-lp-edit-this">
+                <div class="image-container phcode-no-lp-edit-this">
+                    <img id="replaceable-image" src="images/placeholder.svg" alt="Replaceable image" class="replaceable-image">
+                </div>
+            </div>
+
+            <div class="success-message phcode-no-lp-edit" id="success-message-section3">
+                <p id="success-message-text-section3-url" style="display: none;">Czy wiesz, że możesz pobierać obrazy za pomocą przycisku <img src="images/download.svg" alt="Download" class="inline-icon"> Pobierz w Bibliotece obrazów?</p>
+                <p id="success-message-text-section3-local" style="display: none;">Czy wiesz, że możesz kliknąć obraz, aby go użyć bez pobierania?</p>
+            </div>
+
+            <div class="slide-controls phcode-no-lp-edit"></div>
+
+            <div class="hint-content-inline phcode-no-lp-edit" data-section="3">
+                <p style="margin-bottom: 12px; font-weight: 600; color: var(--text-primary);">Aby ukończyć to zadanie:</p>
+                <ul>
+                    <li>Kliknij obrazek, aby otworzyć Bibliotekę obrazów (włącz/wyłącz za pomocą ikony <img src="images/image.svg" alt="Image" class="inline-icon"> na pasku narzędzi lub podwójnym kliknięciem).</li>
+                    <li>W Bibliotece obrazów: najedź kursorem na miniatury, aby wyświetlić ich podgląd</li>
+                    <li>Kliknij miniaturę, aby umieścić ją na swojej stronie, lub kliknij ikonę <img src="images/download.svg" alt="Download" class="inline-icon">, aby najpierw ją pobrać</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Section 4: Edit Elements Visually -->
+        <div class="paper-card section phcode-no-lp-edit-this" id="section-4" data-section="4">
+            <div class="section-header phcode-no-lp-edit">
+                <h2 class="section-title">Edytuj elementy wizualnie</h2>
+                <p class="section-subtitle">Zduplikuj<img src="images/duplicate.svg" alt="Duplicate" class="inline-icon"> kartę poniżej, aby w sumie były <strong>3 karty</strong>, a następnie <strong>usuń<img src="images/trash.svg" alt="Delete" class="inline-icon"> 1 kartę</strong>.</p>
+            </div>
+
+            <div class="progress-toast phcode-no-lp-edit" id="progress-toast-section4">
+                <p id="progress-toast-text-section4">
+                    <span id="card-count-status">1/3 cards</span>,
+                    <span id="delete-count-status">0/1 deleted</span>
+                </p>
+            </div>
+
+            <div class="undo-message phcode-no-lp-edit" id="undo-message-section4">
+                <span class="warning-icon">⚠️</span>
+                <p>Ups! Wszystkie karty zostały usunięte. Naciśnij <strong><span id="undo-shortcut-section4"></span></strong>, aby cofnąć.</p>
+            </div>
+
+            <div class="playground phcode-no-lp-edit-this">
+                <div class="cards-container phcode-no-lp-edit-this">
+                    <div class="demo-card">
+                        <img src="images/placeholder.svg" alt="Obrazek karty" class="card-image">
+                        <h3 class="card-title">Karta</h3>
+                        <p class="card-text">Kliknij ikonę <img src="images/arrowUp.svg" alt="Up" class="inline-icon">&nbsp;na pasku narzędzi powyżej, aby zaznaczyć kartę nadrzędną.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="success-message phcode-no-lp-edit" id="success-message-section4">
+                <span class="success-icon">✓</span>
+                <p id="success-message-text-section4">Doskonale! Opanowałeś powielanie i usuwanie elementów.</p>
+            </div>
+
+            <div class="slide-controls phcode-no-lp-edit"></div>
+
+            <div class="hint-content-inline phcode-no-lp-edit" data-section="4">
+                <p style="margin-bottom: 12px; font-weight: 600; color: var(--text-primary);">Aby ukończyć to zadanie:</p>
+                <ol style="margin: 0 0 0 20px; padding: 0;">
+                    <li style="margin-bottom: 8px; color: var(--text-primary);">Kliknij kartę, aby ją zaznaczyć.</li>
+                    <li style="margin-bottom: 8px; color: var(--text-primary);">Użyj przycisku <img src="images/duplicate.svg" alt="Duplicate" class="inline-icon"> lub naciśnij <strong><span id="duplicate-shortcut"></span></strong>, aby powielać karty, aż będziesz mieć łącznie 3.</li>
+                    <li style="margin-bottom: 8px; color: var(--text-primary);">Zaznacz dowolną kartę i użyj przycisku <img src="images/trash.svg" alt="Delete" class="inline-icon"> lub naciśnij <strong>Delete</strong>, aby ją usunąć.</li>
+                    <li style="margin: 0; color: var(--text-secondary); font-size: 0.9rem;">Wskazówka: Możesz cofnąć operację za pomocą <strong><span id="undo-shortcut-hint"></span></strong> i ponowić ją za pomocą <strong><span id="redo-shortcut-hint"></span></strong>.</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Section 5: Reorder Elements -->
+        <div class="paper-card section phcode-no-lp-edit-this" id="section-5" data-section="5">
+            <div class="section-header phcode-no-lp-edit">
+                <h2 class="section-title">Zmień kolejność elementów przeciąganiem</h2>
+                <p class="section-subtitle">Przeciągnij dowolną notatkę, aby zmienić kolejność.</p>
+            </div>
+
+            <div class="playground phcode-no-lp-edit-this">
+                <div class="notes-container phcode-no-lp-edit-this">
+                    <div class="sticky-note">Drugie miejsce</div>
+                    <div class="sticky-note">Pierwsze miejsce</div>
+                    <div class="sticky-note">Trzecie miejsce</div>
+                </div>
+            </div>
+
+            <div class="success-message phcode-no-lp-edit" id="success-message-section5">
+                <span class="success-icon">✓</span>
+                <p id="success-message-text-section5">Możesz przeciągać elementy w dowolne miejsce na stronie, aby zmienić ich kolejność.</p>
+            </div>
+
+            <div class="slide-controls phcode-no-lp-edit"></div>
+
+            <div class="hint-content-inline phcode-no-lp-edit" data-section="5">
+                <p style="margin-bottom: 12px; font-weight: 600; color: var(--text-primary);">Aby ukończyć to zadanie:</p>
+                <ol style="margin: 0 0 0 20px; padding: 0;">
+                    <li style="margin-bottom: 8px; color: var(--text-primary);">Kliknij i przytrzymaj dowolną notatkę, aby rozpocząć przeciąganie</li>
+                    <li style="margin-bottom: 8px; color: var(--text-primary);">Przesuń ją w górę lub w dół, aby zmienić kolejność</li>
+                    <li style="margin-bottom: 8px; color: var(--text-primary);">Puść, aby upuścić ją w nowym miejscu</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Section 6: Edit Links & Preview Mode (Final Slide) -->
+        <div class="paper-card section phcode-no-lp-edit-this" id="section-6" data-section="6">
+            <div class="section-header phcode-no-lp-edit">
+                <h2 class="section-title">Edytuj linki i wyświetl podgląd strony</h2>
+                <p class="section-subtitle">Wybierz ikonę <img src="images/link.svg" alt="Link" class="inline-icon"> na pasku narzędzi, aby zmienić miejsce, do którego prowadzi ten link.</p>
+            </div>
+
+            <div class="playground phcode-no-lp-edit-this">
+                <div class="link-demo-container phcode-no-lp-edit-this">
+                    <p class="link-demo-text"><a id="editable-link" href="https://docs.phcode.dev/app-links/live-preview-edit" class="demo-link" target="_blank">Edytuj link</a></p>
+                </div>
+            </div>
+
+            <div class="success-message phcode-no-lp-edit" id="success-message-section6">
+                <span class="success-icon">✓</span>
+                <p id="success-message-text-section6">Zedytowano link.</p>
+            </div>
+
+            <div class="mode-explanation phcode-no-lp-edit">
+                <h3 class="mode-title">Tryb edycji a tryb podglądu</h3>
+                <div class="mode-cards" id="mode-cards-hover">
+                    <div class="mode-card edit-mode-card">
+                        <div class="mode-icon"><i class="fas fa-pencil"></i></div>
+                        <div class="mode-info">
+                            <strong>Tryb edycji</strong>
+                            <p>Zaznaczaj i zmieniaj elementy na stronie</p>
+                        </div>
+                    </div>
+                    <div class="mode-card preview-mode-card">
+                        <div class="mode-icon"><i class="fas fa-pencil"></i></div>
+                        <div class="mode-info">
+                            <strong>Tryb podglądu</strong>
+                            <p>Zobacz swoją stronę tak, jak zobaczą ją odwiedzający</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="mode-hint">Naciśnij <strong>F8</strong> lub kliknij przycisk <span class="play-button-hint"><i class="fa-solid fa-pencil"></i></span>, aby przełączyć tryby.</p>
+            </div>
+
+            <div class="slide-controls phcode-no-lp-edit"></div>
+
+            <div class="hint-content-inline phcode-no-lp-edit" data-section="6">
+                <p style="margin-bottom: 12px; font-weight: 600; color: var(--text-primary);">Wskazówki:</p>
+                <ul style="margin: 0 0 0 20px; padding: 0; list-style-type: disc;">
+                    <li style="margin-bottom: 8px; color: var(--text-primary);">Kliknij dowolny link, aby zaznaczyć go do edycji.</li>
+                    <li style="margin-bottom: 8px; color: var(--text-primary);">Włącz opcję <strong>Otwórz w nowej karcie</strong>, aby otwierać linki w osobnej karcie.</li>
+                    <li style="margin-bottom: 0; color: var(--text-primary);">Przełącz na tryb podglądu (<strong>F8</strong>), aby przetestować linki i interakcje</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Section 7: Completion Slide -->
+        <div class="paper-card section completion-slide phcode-no-lp-edit-this" id="section-7" data-section="7">
+            <div class="completion-content phcode-no-lp-edit">
+                <div class="completion-icon">
+                    <img src="images/rocket.svg" alt="Rakieta" class="completion-icon-svg svg-orange">
+                </div>
+                <h2 class="completion-title">Jesteś gotowy do tworzenia!</h2>
+                <p class="completion-body">Nauczyłeś się edytować z podglądem na żywo.<br>Otwórz folder z plikami HTML, aby rozpocząć edycję.</p>
+
+                <p class="completion-helper">Potrzebujesz więcej pomocy?</p>
+
+                <div class="resource-links">
+                    <a href="https://www.youtube.com/@phoenixcodeeditor3764" target="_blank" class="resource-link">
+                        <i class="fab fa-youtube"></i>
+                        <span>YouTube</span>
+                    </a>
+                    <a href="https://docs.phcode.dev/app-links/live-preview-edit" target="_blank" class="resource-link">
+                        <i class="fas fa-book"></i>
+                        <span>Dokumentacja</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="slide-controls phcode-no-lp-edit"></div>
+        </div>
+
+        <!-- Section 8: Bonus - Check Layout with Measurements -->
+        <div class="paper-card section bonus-slide phcode-no-lp-edit-this" id="section-8" data-section="8">
+            <div class="section-header phcode-no-lp-edit">
+                <span class="bonus-badge">Jeszcze jedno</span>
+                <h2 class="section-title">Sprawdź układ za pomocą pomiarów</h2>
+                <p class="section-subtitle">Kliknij <img src="images/verticalEllipsis.svg" alt="menu" class="inline-icon"> na pasku narzędzi i wybierz <strong>Pokaż pomiary</strong>, aby zobaczyć, które pole jest źle wyrównane.</p>
+            </div>
+
+            <div class="playground phcode-no-lp-edit-this">
+                <div class="alignment-demo phcode-no-lp-edit-this">
+                    <div class="align-box" id="align-box-1"><span class="phcode-no-lp-edit">Kliknij <img src="images/verticalEllipsis.svg" alt="menu" class="inline-icon"></span></div>
+                    <div class="align-box misaligned"><span>Pole</span></div>
+                    <div class="align-box"><span>Pole</span></div>
+                </div>
+            </div>
+
+            <div class="slide-controls phcode-no-lp-edit"></div>
+
+            <div class="hint-content-inline phcode-no-lp-edit" data-section="8">
+                <p style="margin-bottom: 12px; font-weight: 600; color: var(--text-primary);">Wskazówki:</p>
+                <ul style="margin: 0 0 0 20px; padding: 0; list-style-type: disc;">
+                    <li style="margin-bottom: 8px; color: var(--text-primary);">Kliknij ikonę <img src="images/verticalEllipsis.svg" alt="More options" class="inline-icon"> na pasku narzędzi lub kliknij prawym przyciskiem myszy, aby otworzyć menu</li>
+                    <li style="margin-bottom: 8px; color: var(--text-primary);">Włącz opcję <strong>Pokaż wymiary</strong>, aby zobaczyć prowadnice odstępów i wyrównania</li>
+                    <li style="margin-bottom: 8px; color: var(--text-primary);">Wymiary pomagają szybko wykrywać problemy z wyrównaniem</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <!-- Confetti Container for Celebrations -->
+    <div class="confetti-container phcode-no-lp-edit" id="confetti-container"></div>
+
+    <!-- Edit/Preview toggle arrow (shown on section 6 hover). Points at the
+         pencil (edit-mode toggle) button in the live-preview toolbar. The
+         former center arrow was removed — it used to point at the preview
+         button when it was the dedicated play icon, but with the new
+         single-pencil toggle there is only one target worth pointing at. -->
+    <div class="arrow-pointer arrow-left" id="arrow-left">
+        <img src="images/arrowUp.svg" alt="Strzałka" class="arrow-svg svg-gold">
+    </div>
+
+    <script src="phoenix-pro.js"></script>
+</body>
+</html>
