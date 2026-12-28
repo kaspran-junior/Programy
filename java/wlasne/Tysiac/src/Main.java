@@ -161,7 +161,13 @@ public class Main {
             return;
         }
 
-        // tutaj dalszy start gry z listą gracze
+        if(g == 3){
+            while(true){
+                System.out.println("Rozdanie   |   "+gracze.getFirst()+"   |   "+gracze.get(1)+"   |   "+gracze.getLast());
+                System.out.println("0.         |   "+"0"+"       |   "+"0"+"       |   "+"0");
+                sc.nextLine();
+            }
+        }
     }
 
     public static void printInitiatePlayer(int s) {
