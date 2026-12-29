@@ -2,12 +2,14 @@ package com.example.restapi.controller;
 
 import com.example.restapi.model.Book;
 import com.example.restapi.rository.BookRepository;
+import com.example.restapi.status.BookStatus;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 
 @RestController
@@ -31,7 +33,7 @@ public class BookController {
     public ResponseEntity<?> getAllBooks(){
         List<Book> book = bookRepository.findAll();
         if(book.isEmpty()){
-            return new ResponseEntity<>("Nie ma żadnych książek", HttpStatus.BAD_REQUEST);
+            return new ResponseEntity<>("Nie ma żadnych książek", HttpStatus.NOT_FOUND);
         }
         return new ResponseEntity<>(book, HttpStatus.OK);
     }
@@ -66,10 +68,32 @@ public class BookController {
     public ResponseEntity<?> deleteAllBooks() {
         List<Book> books = bookRepository.findAll();
         if (books.isEmpty()) {
-            return new ResponseEntity<>("Nie ma żadnych książek", HttpStatus.BAD_REQUEST);
+            return new ResponseEntity<>("Nie ma żadnych książek", HttpStatus.NOT_FOUND);
         }
         bookRepository.deleteAll();
         return new ResponseEntity<>(books, HttpStatus.OK);
+    }
+
+    @PatchMapping("/changeStatus/{bookId}")
+    public ResponseEntity<?> changeStatusPerId(
+            @PathVariable String bookId,
+            @RequestBody Map<String, BookStatus> body) {
+        Optional<Book> optionalBook = bookRepository.findById(bookId);
+
+        if (optionalBook.isEmpty()) {
+            return new ResponseEntity<>("Nie ma książki o tym id", HttpStatus.NOT_FOUND);
+        }
+
+        BookStatus newStatus = body.get("status");
+        if (newStatus == null) {
+            return new ResponseEntity<>("Brak pola status", HttpStatus.BAD_REQUEST);
+        }
+
+        Book bookToUpdate = optionalBook.get();
+        bookToUpdate.setStatus(newStatus);
+        bookRepository.save(bookToUpdate);
+
+        return new ResponseEntity<>("Poprawnie zmieniono status", HttpStatus.OK);
     }
 
 }
