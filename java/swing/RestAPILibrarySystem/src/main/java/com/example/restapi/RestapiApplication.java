@@ -1,5 +1,7 @@
 package com.example.restapi;
 
+import com.example.restapi.controller.BookController;
+import jakarta.annotation.PostConstruct;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
@@ -10,4 +12,8 @@ public class RestapiApplication {
 		SpringApplication.run(RestapiApplication.class, args);
 	}
 
+	@PostConstruct
+	public void start() {
+
+	}
 }
