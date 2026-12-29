@@ -5,10 +5,7 @@ import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 import lombok.Setter;
-import com.example.restapi.controller.BookController;
-import com.example.restapi.rository.BookRepository;
 
-import java.util.Date;
 import java.util.UUID;
 
 @Entity
@@ -19,10 +16,8 @@ import java.util.UUID;
 public class Book {
 
     @Id
-    @Column(name="id")
-    @GeneratedValue(strategy = GenerationType.AUTO)
-    private String id;
-//            = UUID.randomUUID().toString().replace(" ","");
+    @Column(name = "id")
+    private String id = UUID.randomUUID().toString();
 
     @Column(name = "name")
     private String name;
@@ -33,4 +28,7 @@ public class Book {
     @Column(name = "status")
     @Enumerated(EnumType.STRING)
     private BookStatus status;
+
+    @Column(name = "owner")
+    private String owner;
 }

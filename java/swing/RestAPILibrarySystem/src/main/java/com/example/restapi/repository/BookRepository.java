@@ -1,4 +1,4 @@
-package com.example.restapi.rository;
+package com.example.restapi.repository;
 
 import com.example.restapi.model.Book;
 import org.springframework.data.jpa.repository.JpaRepository;

@@ -1,7 +1,7 @@
 package com.example.restapi.controller;
 
 import com.example.restapi.model.Book;
-import com.example.restapi.rository.BookRepository;
+import com.example.restapi.repository.BookRepository;
 import com.example.restapi.status.BookStatus;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
@@ -94,6 +94,35 @@ public class BookController {
         bookRepository.save(bookToUpdate);
 
         return new ResponseEntity<>("Poprawnie zmieniono status", HttpStatus.OK);
+    }
+
+    @PostMapping("/borrow")
+    public ResponseEntity<?> borrow(@RequestBody Map<String,String> map){
+        Optional<Book> book = bookRepository.findById(map.get("id"));
+        if(book.isPresent()){
+            book.get().setOwner(map.get("owner"));
+            book.get().setStatus(BookStatus.BORROWED);
+            bookRepository.save(book.get());
+            return new ResponseEntity<>("Książka "+book.get().getName()+
+                    " (id: "+map.get("id")+") została wyporzyczona poprawnie na "+
+                    map.get("time")+" dni dla użytkownika "+map.get("owner"),HttpStatus.OK);
+        }else{
+            return new ResponseEntity<>("Nie ma książki o tym id",HttpStatus.NOT_FOUND);
+        }
+    }
+
+    @PostMapping("/returnBook/{bookId}")
+    public ResponseEntity<?> returnBook(@PathVariable String bookId){
+        Optional<Book> book = bookRepository.findById(bookId);
+        if(book.isPresent()){
+            book.get().setOwner("Biblioteka");
+            book.get().setStatus(BookStatus.AVALIABLE);
+            return new ResponseEntity<>("Książka "+book.get().getName()+
+                    " (id: "+bookId+") została zwrócona poprawnie przez "+
+                    book.get().getOwner(),HttpStatus.OK);
+        }else{
+            return new ResponseEntity<>("Nie ma książki o tym id",HttpStatus.NOT_FOUND);
+        }
     }
 
 }
