@@ -123,6 +123,7 @@ public class Main {
     public static void nowaGra(Scanner sc) {
         wyczyscEkran();
         ArrayList<String> gracze = new ArrayList<>();
+        ArrayList<Integer> pkt = new ArrayList<>(List.of());
         wyczyscEkran();
         System.out.flush();
         System.out.println(Colors.BLUE("============= NOWA GRA =============="));
@@ -148,6 +149,7 @@ public class Main {
                 printInitiatePlayer(i);
                 String imie = sc.nextLine().trim();
                 if (!imie.isBlank()) {
+                    pkt.add(0);
                     gracze.add(imie);
                     break;
                 }
@@ -163,15 +165,22 @@ public class Main {
 
         if(g == 3){
             while(true){
-                System.out.println("Rozdanie   |   "+gracze.getFirst()+"   |   "+gracze.get(1)+"   |   "+gracze.getLast());
-                System.out.println("0.         |   "+"0"+"       |   "+"0"+"       |   "+"0");
+                System.out.println("Rozdanie      "+gracze.getFirst()+"            "+gracze.get(1)+"          "+gracze.getLast());
+                System.out.println("0.            |    "+pkt.getFirst()+
+                        "    |      |    "+pkt.get(1)+"    |      |     "+pkt.getLast()+"    |");
                 sc.nextLine();
+                //Będzie kontynuowany
+
             }
         }
     }
 
     public static void printInitiatePlayer(int s) {
         System.out.println(Colors.BOLD("Podaj imię gracza nr " + s + ":"));
+    }
+
+    public static int playerNameLen(String name){
+        return name.length();
     }
 
 
