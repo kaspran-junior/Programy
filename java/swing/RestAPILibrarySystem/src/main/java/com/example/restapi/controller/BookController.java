@@ -4,6 +4,7 @@ import com.example.restapi.model.Book;
 import com.example.restapi.repository.BookRepository;
 import com.example.restapi.status.BookStatus;
 import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -12,6 +13,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 
+@Slf4j
 @RestController
 @RequestMapping("/books")
 @RequiredArgsConstructor
@@ -20,28 +22,28 @@ public class BookController {
     private final BookRepository bookRepository;
 
     @GetMapping("/{bookId}")
-    public ResponseEntity<?> getBooks(@PathVariable String bookId){
+    public ResponseEntity<?> getBooks(@PathVariable String bookId) {
         Optional<Book> book = bookRepository.findById(bookId);
-        if(book.isPresent()){
+        if (book.isPresent()) {
             return new ResponseEntity<>(book.get(), HttpStatus.OK);
-        }else{
+        } else {
             return new ResponseEntity<>("Nie ma książki o tym id", HttpStatus.NOT_FOUND);
         }
     }
 
     @GetMapping("/getAllBooks")
-    public ResponseEntity<?> getAllBooks(){
+    public ResponseEntity<?> getAllBooks() {
         List<Book> book = bookRepository.findAll();
-        if(book.isEmpty()){
+        if (book.isEmpty()) {
             return new ResponseEntity<>("Nie ma żadnych książek", HttpStatus.NOT_FOUND);
         }
         return new ResponseEntity<>(book, HttpStatus.OK);
     }
 
     @PostMapping("/addBooks")
-    public ResponseEntity<?> addBook(@RequestBody Book book){
+    public ResponseEntity<?> addBook(@RequestBody Book book) {
         Book savedBook = bookRepository.save(book);
-        return new ResponseEntity<>(savedBook,HttpStatus.CREATED);
+        return new ResponseEntity<>(savedBook, HttpStatus.CREATED);
     }
 
     @GetMapping("/converter")
@@ -97,32 +99,64 @@ public class BookController {
     }
 
     @PostMapping("/borrow")
-    public ResponseEntity<?> borrow(@RequestBody Map<String,String> map){
-        Optional<Book> book = bookRepository.findById(map.get("id"));
-        if(book.isPresent()){
-            book.get().setOwner(map.get("owner"));
-            book.get().setStatus(BookStatus.BORROWED);
-            bookRepository.save(book.get());
-            return new ResponseEntity<>("Książka "+book.get().getName()+
-                    " (id: "+map.get("id")+") została wyporzyczona poprawnie na "+
-                    map.get("time")+" dni dla użytkownika "+map.get("owner"),HttpStatus.OK);
-        }else{
-            return new ResponseEntity<>("Nie ma książki o tym id",HttpStatus.NOT_FOUND);
+    public ResponseEntity<?> borrow(@RequestBody Map<String, String> map) {
+        if(map.get("id").isBlank()){
+            return new ResponseEntity<>("Podaj id",HttpStatus.LENGTH_REQUIRED);
         }
+        if(map.get("time").isBlank()){
+            return new ResponseEntity<>("Podaj czas na który chcesz wyporzyczyć książkę",HttpStatus.BAD_REQUEST);
+        }
+
+        if(map.get("owner").equals("Library")){
+            return new ResponseEntity<>("Użytkownik Library nie może wypożyczyć książki",HttpStatus.BAD_REQUEST);
+        } else if (map.get("owner").isBlank()) {
+
+        }
+
+        try {
+            int time = Integer.parseInt(map.get("time"));
+            if(time<1){
+                return new ResponseEntity<>("Czas wyporzyczenia musi być dodatni",HttpStatus.BAD_REQUEST);
+            }
+
+            Optional<Book> book = bookRepository.findById(map.get("id"));
+            if (book.isPresent()) {
+                if (book.get().getStatus().equals(BookStatus.AVALIABLE)) {
+                    book.get().setOwner(map.get("owner"));
+                    book.get().setStatus(BookStatus.BORROWED);
+                    bookRepository.save(book.get());
+                    return new ResponseEntity<>("Książka " + book.get().getName() +
+                            " (id: " + map.get("id") + ") została wyporzyczona poprawnie na " +
+                            map.get("time") + " dni dla użytkownika " + map.get("owner"), HttpStatus.OK);
+                } else {
+                    return new ResponseEntity<>("Ta książka jest zajęta", HttpStatus.BAD_REQUEST);
+                }
+            } else {
+                return new ResponseEntity<>("Nie ma książki o tym id", HttpStatus.NOT_FOUND);
+            }
+        }catch (NumberFormatException e){
+            return new ResponseEntity<>("Padaj poprawny format dla czas",HttpStatus.BAD_REQUEST);
+        }
+
     }
 
     @PostMapping("/returnBook/{bookId}")
-    public ResponseEntity<?> returnBook(@PathVariable String bookId){
+    public ResponseEntity<?> returnBook(@PathVariable String bookId) {
         Optional<Book> book = bookRepository.findById(bookId);
-        if(book.isPresent()){
-            book.get().setOwner("Biblioteka");
-            book.get().setStatus(BookStatus.AVALIABLE);
-            return new ResponseEntity<>("Książka "+book.get().getName()+
-                    " (id: "+bookId+") została zwrócona poprawnie przez "+
-                    book.get().getOwner(),HttpStatus.OK);
-        }else{
-            return new ResponseEntity<>("Nie ma książki o tym id",HttpStatus.NOT_FOUND);
+        if (book.isPresent()) {
+            if (book.get().getStatus().equals(BookStatus.BORROWED)) {
+                book.get().setOwner("Biblioteka");
+                book.get().setStatus(BookStatus.AVALIABLE);
+                return new ResponseEntity<>("Książka " + book.get().getName() +
+                        " (id: " + bookId + ") została zwrócona poprawnie przez " +
+                        book.get().getOwner(), HttpStatus.OK);
+            }else{
+                return new ResponseEntity<>("Nie można zwrócić książki",HttpStatus.BAD_REQUEST);
+            }
+        } else {
+            return new ResponseEntity<>("Nie ma książki o tym id", HttpStatus.NOT_FOUND);
         }
     }
-
 }
+
+
