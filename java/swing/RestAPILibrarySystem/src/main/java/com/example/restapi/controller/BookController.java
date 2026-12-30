@@ -2,6 +2,7 @@ package com.example.restapi.controller;
 
 import com.example.restapi.model.Book;
 import com.example.restapi.repository.BookRepository;
+import com.example.restapi.repository.UserRepository;
 import com.example.restapi.status.BookStatus;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -20,6 +21,8 @@ import java.util.Optional;
 public class BookController {
 
     private final BookRepository bookRepository;
+
+    private final UserRepository userRepository;
 
     @GetMapping("/{bookId}")
     public ResponseEntity<?> getBooks(@PathVariable String bookId) {
@@ -155,6 +158,18 @@ public class BookController {
             }
         } else {
             return new ResponseEntity<>("Nie ma książki o tym id", HttpStatus.NOT_FOUND);
+        }
+    }
+
+
+    @PostMapping("/addUser")
+    public ResponseEntity<?> addUser(@RequestBody Map<String,String> map){
+        String name = map.get("name");
+        String lastname = map.get("lastname");
+        int limit = Integer.parseInt( map.get("limit"));
+
+        if(name.matches(".*\\d.*") || lastname.matches(".*\\d.*")){
+            return new ResponseEntity<>("Inie ani nazwisko nie mogą mieć cyfr ani znaków specjalnych",HttpStatus.BAD_REQUEST);
         }
     }
 }
