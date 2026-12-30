@@ -1177,3 +1177,30 @@ alter table if exists book add column user varchar(255) [42001-252]
 2026-12-29 19:35:42.308707+01:00 jdbc[3]: exception
 org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "alter table if exists book add column [*]user varchar(255)"; expected "identifier"; SQL statement:
 alter table if exists book add column user varchar(255) [42001-252]
+2026-12-30 15:12:50.214783+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table [*]user (id varchar(255) not null, email varchar(255), lastname varchar(255), limit integer, name varchar(255), primary key (id))"; expected "identifier"; SQL statement:
+create table user (id varchar(255) not null, email varchar(255), lastname varchar(255), limit integer, name varchar(255), primary key (id)) [42001-252]
+2026-12-30 15:14:12.875021+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table [*]user (id varchar(255) not null, email varchar(255), lastname varchar(255), limit integer, name varchar(255), primary key (id))"; expected "identifier"; SQL statement:
+create table user (id varchar(255) not null, email varchar(255), lastname varchar(255), limit integer, name varchar(255), primary key (id)) [42001-252]
+2026-12-30 15:14:41.790006+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table [*]user (id varchar(255) not null, email varchar(255), lastname varchar(255), limit integer, name varchar(255), primary key (id))"; expected "identifier"; SQL statement:
+create table user (id varchar(255) not null, email varchar(255), lastname varchar(255), limit integer, name varchar(255), primary key (id)) [42001-252]
+2026-12-30 15:15:32.668227+01:00 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "SHOW COLUMNS FROM [*]USER"; expected "identifier"; SQL statement:
+SHOW COLUMNS FROM USER [42001-252]
+2026-12-30 15:16:06.311989+01:00 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "SHOW COLUMNS FROM [*]USER"; expected "identifier"; SQL statement:
+SHOW COLUMNS FROM USER [42001-252]
+2026-12-30 15:16:11.954064+01:00 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "SHOW COLUMNS FROM [*]USER"; expected "identifier"; SQL statement:
+SHOW COLUMNS FROM USER [42001-252]
+2026-12-30 15:16:14.984452+01:00 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "SHOW COLUMNS FROM [*]USER"; expected "identifier"; SQL statement:
+SHOW COLUMNS FROM USER [42001-252]
+2026-12-30 15:16:14.985415+01:00 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]D"; expected "DELETE, DROP"; SQL statement:
+D [42001-252]
+2026-12-30 15:16:29.736876+01:00 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "SHOW COLUMNS [*]USER"; expected "FROM"; SQL statement:
+SHOW COLUMNS USER [42001-252]

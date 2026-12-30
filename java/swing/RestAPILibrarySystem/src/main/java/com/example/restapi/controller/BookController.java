@@ -1,6 +1,7 @@
 package com.example.restapi.controller;
 
 import com.example.restapi.model.Book;
+import com.example.restapi.model.User;
 import com.example.restapi.repository.BookRepository;
 import com.example.restapi.repository.UserRepository;
 import com.example.restapi.status.BookStatus;
@@ -166,12 +167,26 @@ public class BookController {
     public ResponseEntity<?> addUser(@RequestBody Map<String,String> map){
         String name = map.get("name");
         String lastname = map.get("lastname");
-        int limit = Integer.parseInt( map.get("limit"));
+        String email = map.get("email");
 
-        if(name.matches(".*\\d.*") || lastname.matches(".*\\d.*")){
-            return new ResponseEntity<>("Inie ani nazwisko nie mogą mieć cyfr ani znaków specjalnych",HttpStatus.BAD_REQUEST);
+        if(map.get("limit").matches(".*\\D.*")){
+            return new ResponseEntity<>("Podaj limit w poprawnej formie",HttpStatus.BAD_REQUEST);
         }
+        int limit = Integer.parseInt(map.get("limit"));
+        if(name.matches(".*\\d.*") || lastname.matches(".*\\d.*") || name.matches(".*\\W.*") || lastname.matches(".*\\W.*")){
+            return new ResponseEntity<>("Imie ani nazwisko nie mogą mieć cyfr ani znaków specjalnych",HttpStatus.BAD_REQUEST);
+        }
+        User userToSave = new User();
+        userToSave.setName(name);
+        userToSave.setLastname(lastname);
+        userToSave.setLimit(limit);
+        userToSave.setEmail(email);
+
+        userRepository.save(userToSave);
+
+        return new ResponseEntity<>("Poprawie dodano nowego użytkownika",HttpStatus.CREATED);
     }
+
 }
 
 

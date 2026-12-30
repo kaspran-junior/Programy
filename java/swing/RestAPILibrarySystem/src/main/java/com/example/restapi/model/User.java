@@ -16,6 +16,7 @@ import java.util.UUID;
 @RequiredArgsConstructor
 public class User {
     @Id
+    @Column(name = "id")
     private String  id = UUID.randomUUID().toString();
 
     @Column(name = "name")
@@ -26,4 +27,7 @@ public class User {
 
     @Column(name = "limit")
     private int limit;
+
+    @Column(name = "email")
+    private String email;
 }
