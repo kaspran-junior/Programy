@@ -10,7 +10,7 @@ import lombok.extern.apachecommons.CommonsLog;
 import java.util.UUID;
 
 @Entity
-@Table(name = "user")
+@Table(name = "users")
 @Getter
 @Setter
 @RequiredArgsConstructor
@@ -25,9 +25,16 @@ public class User {
     @Column(name = "lastname")
     private String lastname;
 
-    @Column(name = "limit")
+    @Column(name = "borrow_limit")
     private int limit;
 
     @Column(name = "email")
     private String email;
+
+    @Column(name = "wypozyczone")
+    private int wypo;
+
+    @Column(name = "nazwKonta")
+    private String nazwaKonta;
+
 }

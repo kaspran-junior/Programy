@@ -108,13 +108,11 @@ public class BookController {
             return new ResponseEntity<>("Podaj id",HttpStatus.LENGTH_REQUIRED);
         }
         if(map.get("time").isBlank()){
-            return new ResponseEntity<>("Podaj czas na który chcesz wyporzyczyć książkę",HttpStatus.BAD_REQUEST);
+            return new ResponseEntity<>("Podaj czas na który chcesz wyporzyczyć książkę",HttpStatus.LENGTH_REQUIRED);
         }
 
-        if(map.get("owner").equals("Library")){
-            return new ResponseEntity<>("Użytkownik Library nie może wypożyczyć książki",HttpStatus.BAD_REQUEST);
-        } else if (map.get("owner").isBlank()) {
-
+        if(map.get("userId").isBlank()){
+            return new ResponseEntity<>("Podaj nazwę użytkownika",HttpStatus.LENGTH_REQUIRED);
         }
 
         try {
@@ -124,16 +122,24 @@ public class BookController {
             }
 
             Optional<Book> book = bookRepository.findById(map.get("id"));
+            Optional<User> user = userRepository.findById(map.get("userId"));
             if (book.isPresent()) {
-                if (book.get().getStatus().equals(BookStatus.AVALIABLE)) {
-                    book.get().setOwner(map.get("owner"));
-                    book.get().setStatus(BookStatus.BORROWED);
-                    bookRepository.save(book.get());
-                    return new ResponseEntity<>("Książka " + book.get().getName() +
-                            " (id: " + map.get("id") + ") została wyporzyczona poprawnie na " +
-                            map.get("time") + " dni dla użytkownika " + map.get("owner"), HttpStatus.OK);
-                } else {
-                    return new ResponseEntity<>("Ta książka jest zajęta", HttpStatus.BAD_REQUEST);
+                if(user.isPresent()) {
+                    if(user.get().getWypo() >= user.get().getLimit()){
+                        return new ResponseEntity<>("Użytkownik wykożystał swój limit książek",HttpStatus.BAD_REQUEST);
+                    }
+                    if (book.get().getStatus().equals(BookStatus.AVALIABLE)) {
+                        book.get().setOwner(map.get("UserId"));
+                        book.get().setStatus(BookStatus.BORROWED);
+                        bookRepository.save(book.get());
+                        return new ResponseEntity<>("Książka " + book.get().getName() +
+                                " (id: " + map.get("id") + ") została wyporzyczona poprawnie na " +
+                                map.get("time") + " dni dla użytkownika " + map.get("acName"), HttpStatus.OK);
+                    } else {
+                        return new ResponseEntity<>("Ta książka jest zajęta", HttpStatus.BAD_REQUEST);
+                    }
+                }else{
+                    return new ResponseEntity<>("Nie ma takiego użytkownika",HttpStatus.BAD_REQUEST);
                 }
             } else {
                 return new ResponseEntity<>("Nie ma książki o tym id", HttpStatus.NOT_FOUND);
@@ -141,9 +147,8 @@ public class BookController {
         }catch (NumberFormatException e){
             return new ResponseEntity<>("Padaj poprawny format dla czas",HttpStatus.BAD_REQUEST);
         }
-
     }
-
+    //Do poprawy
     @PostMapping("/returnBook/{bookId}")
     public ResponseEntity<?> returnBook(@PathVariable String bookId) {
         Optional<Book> book = bookRepository.findById(bookId);
@@ -153,7 +158,7 @@ public class BookController {
                 book.get().setStatus(BookStatus.AVALIABLE);
                 return new ResponseEntity<>("Książka " + book.get().getName() +
                         " (id: " + bookId + ") została zwrócona poprawnie przez " +
-                        book.get().getOwner(), HttpStatus.OK);
+                        userRepository.findById(book.get().getOwner()).get().getNazwaKonta() , HttpStatus.OK);
             }else{
                 return new ResponseEntity<>("Nie można zwrócić książki",HttpStatus.BAD_REQUEST);
             }
@@ -168,6 +173,11 @@ public class BookController {
         String name = map.get("name");
         String lastname = map.get("lastname");
         String email = map.get("email");
+        String nazwaKonta = map.get("acName");
+
+        if(userRepository.existsByNazwaKonta(nazwaKonta)){
+            return new ResponseEntity<>("Tak nazwa konta już istnieje",HttpStatus.BAD_REQUEST);
+        }
 
         if(map.get("limit").matches(".*\\D.*")){
             return new ResponseEntity<>("Podaj limit w poprawnej formie",HttpStatus.BAD_REQUEST);
@@ -181,6 +191,8 @@ public class BookController {
         userToSave.setLastname(lastname);
         userToSave.setLimit(limit);
         userToSave.setEmail(email);
+        userToSave.setWypo(0);
+        userToSave.setNazwaKonta(nazwaKonta);
 
         userRepository.save(userToSave);
 
