@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="01628ccc-0c0b-4c32-90d1-258fa9145baa" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/java/com/example/restapi/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/java/com/example/restapi/service/UserService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../../README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/do_terminala/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/do_terminala/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/do_terminala/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/do_terminala/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/do_terminala/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/do_terminala/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/do_terminala/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/do_terminala/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/do_terminala/src/main/java/gra_w_wojnę/Colors.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/do_terminala/src/main/java/gra_w_wojnę/Colors.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/do_terminala/src/main/java/gra_w_wojnę/Colors.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/do_terminala/src/main/java/gra_w_wojnę/Colors.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/do_terminala/src/main/java/gra_w_wojnę/Main$Colors.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/do_terminala/src/main/java/gra_w_wojnę/Main$Colors.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/do_terminala/src/main/java/gra_w_wojnę/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/do_terminala/src/main/java/gra_w_wojnę/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/do_terminala/src/main/java/gra_w_wojnę/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/do_terminala/src/main/java/gra_w_wojnę/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/expenses.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/programy_.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/programy_.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/BMI.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/BMI.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/BMI_kalkulator.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/BMI_kalkulator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/bazaDanych.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/bazaDanych.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/exepnses.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/exepnses.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/liczby_bliźniacze.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/liczby_bliźniacze.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/liczby_doskonałe.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/liczby_doskonałe.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/liczby_piersze.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/liczby_piersze.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/nww_nwd_dzil.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/nww_nwd_dzil.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/pracownik.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/pracownik.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/program0.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/program0.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/program1.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/program1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/program10.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/program10.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/program11.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/program11.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/program11.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/program11.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/program13.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/program13.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/program2.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/program2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/program3.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/program3.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/program4.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/program4.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/program5.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/program5.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/program6.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/program6.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/program7.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/program7.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/program8.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/program8.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/program9.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/program9.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/saldo.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/saldo.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/ustawienia.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/ustawienia.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/wisielec.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/wisielec.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/writingException.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/writingException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/src/wydatek.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/wydatek.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/programy_/ustawienia.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/ustawienia.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/FileManager/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/FileManager/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/expenses.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/expenses.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/FileManager/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/BMI.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/BMI.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/BMI_kalkulator.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/programy_/src/BMI_kalkulator.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/BMI_kalkulator.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/BMI_kalkulator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/bazaDanych.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/bazaDanych.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/exepnses.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/expenses.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/liczby_bliźniacze.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/liczby_bliźniacze.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/liczby_doskonałe.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/liczby_doskonałe.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/liczby_piersze.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/liczby_piersze.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/nww_nwd_dzil.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/nww_nwd_dzil.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/pracownik.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/pracownik.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/program0.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/program0.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/program1.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/program1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/program10.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/program10.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/program11.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/program11.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/program11.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/program11.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/program13.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/program13.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/program2.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/program2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/program3.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/program3.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/program4.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/program4.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/program5.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/program5.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/program6.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/program6.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/program7.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/program7.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/program8.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/program8.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/program9.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/program9.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/saldo.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/saldo.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/ustawienia.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/ustawienia.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/wisielec.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/wisielec.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/writingException.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/writingException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/src/wydatek.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/wydatek.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/programy_/ustawienia.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/src/exepnses.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/saldof.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/saldof.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/java/module-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/java/org/example/Controller.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/java/org/example/Controller.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/java/org/example/Controller_dod_wdt.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/java/org/example/Controller_dod_wdt.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/java/org/example/Controller_dod_wpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/java/org/example/Controller_dod_wpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/java/org/example/Controller_log.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/java/org/example/Controller_log.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/java/org/example/Controller_ust.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/java/org/example/Controller_ust.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/java/org/example/Controller_wys_wyd.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/java/org/example/Controller_wys_wyd.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/java/org/example/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/java/org/example/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/resources/MainView.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/resources/MainView.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/resources/dodaj_wplyw.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/resources/dodaj_wplyw.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/resources/dodaj_wydatek.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/resources/dodaj_wydatek.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/resources/kas.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/resources/kas.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/resources/kasu.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/resources/kasu.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/resources/kasul.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/resources/kasul.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/resources/log.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/resources/log.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/resources/pyt_has.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/resources/pyt_has.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/resources/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/resources/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/resources/ustawienia.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/resources/ustawienia.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/resources/usthis.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/resources/usthis.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/resources/ustsal.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/resources/ustsal.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/resources/wyswietl_wydatki.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/resources/wyswietl_wydatki.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/resources/zamiahasreq.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/resources/zamiahasreq.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/src/main/resources/zmiahas.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/src/main/resources/zmiahas.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/ustawienia.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/ustawienia.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Intelij/untitledx/wypelniacz.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../GUI/untitledx/wypelniacz.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/do_terminala/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/Tysiac/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/.idea/dataSources.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/editor.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/.idea/editor.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/do_terminala/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/FileManager/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/FileManager/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HELP.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/HELP.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dataBase.mv.db" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/dataBase.mv.db" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dataBase.trace.db" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/dataBase.trace.db" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/restapi/restapi/mvnw" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/restapi/restapi/mvnw.cmd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/restapi/restapi/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/restapi/RestapiApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/java/com/example/restapi/RestapiApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/restapi/controller/BookController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/java/com/example/restapi/controller/BookController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/restapi/controller/Experimental.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/java/com/example/restapi/controller/Experimental.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/restapi/controller/UserController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/restapi/exeption/GlobalExceptionHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/java/com/example/restapi/exeption/GlobalExceptionHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/restapi/exeption/IllegalObjectArgumentException.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/java/com/example/restapi/exeption/IllegalObjectArgumentException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/restapi/exeption/LengthRequiredException.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/java/com/example/restapi/exeption/LengthRequiredException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/restapi/exeption/ObjectNotFoundException.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/java/com/example/restapi/exeption/ObjectNotFoundException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/restapi/model/Book.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/java/com/example/restapi/model/Book.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/restapi/model/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/java/com/example/restapi/model/User.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/restapi/repository/BookRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/java/com/example/restapi/repository/BookRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/restapi/repository/UserRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/java/com/example/restapi/repository/UserRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/restapi/service/BookService.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/java/com/example/restapi/service/BookService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/restapi/service/UserService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/restapi/status/BookStatus.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/java/com/example/restapi/status/BookStatus.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/reqests/getAllBooks.http" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/resources/reqests/getAllBooks.http" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/static/css/script.css" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/ustawienia.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/static/html/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/resources/static/html/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/example/restapi/RestapiApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/restapi/restapi/src/test/java/com/example/restapi/RestapiApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/programy_/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/.idea/jarRepositories.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/.idea/jarRepositories.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/Tysiac/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/HELP.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/HELP.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/mvnw" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/mvnw" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/mvnw.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/mvnw.cmd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/src/main/java/com/example/restapi/RestapiApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/restapi/restapi/src/main/java/com/example/restapi/RestapiApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/src/main/java/com/example/restapi/controller/BookController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/src/main/java/com/example/restapi/controller/BookController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/src/main/java/com/example/restapi/model/Book.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/src/main/java/com/example/restapi/model/Book.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/src/main/java/com/example/restapi/rository/BookRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/restapi/restapi/src/main/java/com/example/restapi/rository/BookRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/restapi/restapi/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/src/test/java/com/example/restapi/RestapiApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/test/java/com/example/restapi/RestapiApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/target/classes/com/example/restapi/RestapiApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/target/classes/com/example/restapi/RestapiApplication.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/target/classes/com/example/restapi/controller/BookController.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/target/classes/com/example/restapi/controller/BookController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/target/classes/com/example/restapi/model/Book.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/target/classes/com/example/restapi/model/Book.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/target/classes/com/example/restapi/rository/BookRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/target/classes/com/example/restapi/rository/BookRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../restAPI_thymleaf/target/test-classes/com/example/restapi/RestapiApplicationTests.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/target/test-classes/com/example/restapi/RestapiApplicationTests.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/FileManager/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/FileManager/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/FileManager/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/FileManager/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/FileManager/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/FileManager/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/FileManager/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/FileManager/src/main/java/org/example/FileManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/FileManager/src/main/java/org/example/FileManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/FileManager/src/main/java/org/example/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/FileManager/src/main/java/org/example/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/KtoPozmywaAI/KtoPozmywaAI$Move.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/KtoPozmywaAI/KtoPozmywaAI$Move.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/KtoPozmywaAI/KtoPozmywaAI$Result.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/KtoPozmywaAI/KtoPozmywaAI$Result.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/KtoPozmywaAI/KtoPozmywaAI$State.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/KtoPozmywaAI/KtoPozmywaAI$State.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/KtoPozmywaAI/KtoPozmywaAI$Tile.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/KtoPozmywaAI/KtoPozmywaAI$Tile.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/KtoPozmywaAI/KtoPozmywaAI.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/KtoPozmywaAI/KtoPozmywaAI.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/KtoPozmywaAI/KtoPozmywaAI.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/KtoPozmywaAI/KtoPozmywaAI.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/Tysiac/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/Tysiac/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/Tysiac/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/Tysiac/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/Tysiac/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/Tysiac/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/Tysiac/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/Tysiac/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/Tysiac/Gry/Gra.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/RestAPILibrarySystem/src/main/resources/static/css/script.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/Tysiac/Tysiac.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/Tysiac/Tysiac.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/Tysiac/src/Main$Colors.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/Tysiac/src/Main$Colors.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/Tysiac/src/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/Tysiac/src/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/Tysiac/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/Tysiac/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/ASCII/AsciiConverter.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/ASCII/AsciiConverter.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/ASCII/AsciiConverter.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/ASCII/AsciiConverter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/.idea/DIAGN.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/.idea/DIAGN.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/.idea/jarRepositories.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/.idea/jarRepositories.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/cmd.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/cmd.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/out/production/cmd/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/out/production/cmd/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/out/production/cmd/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/out/production/cmd/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/out/production/cmd/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/out/production/cmd/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/out/production/cmd/cmd.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/out/production/cmd/cmd.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/out/production/cmd/out/production/cmd/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/out/production/cmd/out/production/cmd/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/out/production/cmd/out/production/cmd/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/out/production/cmd/out/production/cmd/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/out/production/cmd/out/production/cmd/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/out/production/cmd/out/production/cmd/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/out/production/cmd/out/production/cmd/untitled.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/out/production/cmd/out/production/cmd/untitled.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/out/production/cmd/proces.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/out/production/cmd/proces.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/out/production/cmd/terminalClient.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/out/production/cmd/terminalClient.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/src/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/src/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/src/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/src/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/src/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/src/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/src/cmd.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/src/cmd.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/src/out/production/cmd/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/src/out/production/cmd/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/src/out/production/cmd/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/src/out/production/cmd/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/src/out/production/cmd/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/src/out/production/cmd/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/src/out/production/cmd/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/src/out/production/cmd/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/src/out/production/cmd/proces.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/src/out/production/cmd/proces.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/src/out/production/cmd/terminalClient.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/src/out/production/cmd/terminalClient.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/src/out/production/cmd/untitled.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/src/out/production/cmd/untitled.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/src/proces.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/src/proces.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/cmd/src/terminalClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/cmd/src/terminalClient.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/DIAGN/out/production/cmd/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/DIAGN/out/production/cmd/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/WifiAuditor/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/WifiAuditor/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/WifiAuditor/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/WifiAuditor/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/WifiAuditor/PasswordAnalyzer.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/WifiAuditor/PasswordAnalyzer.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/WifiAuditor/PasswordAnalyzer.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/WifiAuditor/PasswordAnalyzer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/WifiAuditor/SecurityReport.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/WifiAuditor/SecurityReport.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/WifiAuditor/SecurityReport.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/WifiAuditor/SecurityReport.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/WifiAuditor/WifiAttack.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/WifiAuditor/WifiAttack.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/WifiAuditor/WifiScanner.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/WifiAuditor/WifiScanner.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/WifiAuditor/WifiScanner.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/WifiAuditor/WifiScanner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/WifiAuditor/WordlistReader.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/WifiAuditor/WordlistReader.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/WifiAuditor/WordlistReader.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/WifiAuditor/WordlistReader.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/narzendzia/WifiAuditor/hasla.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/narzendzia/WifiAuditor/hasla.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/restapi/restapi/.gitattributes" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/restapi/restapi/.gitattributes" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/restapi/restapi/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/restapi/restapi/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/restapi/restapi/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/restapi/restapi/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/restapi/restapi/mvnw" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/mvnw" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/restapi/restapi/mvnw.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/mvnw.cmd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/restapi/restapi/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/restapi/restapi/src/main/java/com/example/restapi/RestapiApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/src/main/java/com/example/restapi/RestapiApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/restapi/restapi/src/main/java/com/example/restapi/controller/BookController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/restapi/restapi/src/main/java/com/example/restapi/controller/BookController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/restapi/restapi/src/main/java/com/example/restapi/model/Book.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/restapi/restapi/src/main/java/com/example/restapi/model/Book.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/restapi/restapi/src/main/java/com/example/restapi/rository/BookRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/src/main/java/com/example/restapi/rository/BookRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/restapi/restapi/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/target/classes/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/restapi/restapi/src/test/java/com/example/restapi/RestapiApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Web (http)/restAPI_thymleaf/src/test/java/com/example/restapi/RestapiApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/tysiac/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/tysiac/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/wojna/Main$Colors.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/wojna/Main$Colors.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/wojna/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/wojna/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../wlasne/wojna/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Terminal/wojna/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../swing/restapi/Project1/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../swing/restapi/Project1/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../swing/restapi/Project1/.idea/jarRepositories.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../swing/restapi/Project1/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../swing/restapi/Project1/.idea/workspace.xml" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseLocalColorSettings">
+    <colors>
+      <entry key="588548da-6f4b-4bda-80d3-d027ba128a97" value="" />
+    </colors>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Interface" />
+        <option value="HTML File" />
+        <option value="HTTP Request" />
+        <option value="Class" />
+        <option value="Exception" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="HttpClientOnboardingState"><![CDATA[{
+  "isOnboardingCommentShown": true
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.4537968917712345" />
+      <entry key="MS500" value="2.6116331855277517" />
+      <entry key="S2" value="4.334112091985698" />
+      <entry key="S5" value="5.205177636329523" />
+      <entry key="S10" value="5.5770918876975" />
+      <entry key="S30" value="5.852922139199496" />
+      <entry key="S60" value="5.925678992453688" />
+      <entry key="M2" value="5.973000748424764" />
+      <entry key="M5" value="7.16767029533434" />
+      <entry key="M10" value="13.405380527949267" />
+      <entry key="M15" value="20.45206565152141" />
+      <entry key="M30" value="35.994265664406775" />
+      <entry key="H1" value="58.67958483353373" />
+      <entry key="H2" value="109.27102321686502" />
+      <entry key="H4" value="211.66447738774158" />
+      <entry key="D1" value="724.4959419190076" />
+      <entry key="W1" value="1023.23411855008" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="4.369642334899042E-118" />
+      <entry key="MS500" value="3.3735752433628446E-24" />
+      <entry key="S2" value="1.4107803177319434E-6" />
+      <entry key="S5" value="0.005789636657277426" />
+      <entry key="S10" value="0.11269305198368264" />
+      <entry key="S30" value="1.3216137137780586" />
+      <entry key="S60" value="3.0268217155285506" />
+      <entry key="M2" value="4.839989084059778" />
+      <entry key="M5" value="7.295849605954263" />
+      <entry key="M10" value="11.993359605582016" />
+      <entry key="M15" value="17.644030645915997" />
+      <entry key="M30" value="32.15378050575981" />
+      <entry key="H1" value="52.43874183833016" />
+      <entry key="H2" value="89.87472482079951" />
+      <entry key="H4" value="158.94929563174048" />
+      <entry key="D1" value="475.7358415704183" />
+      <entry key="W1" value="652.4687241112956" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3829104110067958" />
+      <entry key="MS500" value="2.573775967175729" />
+      <entry key="S2" value="4.319716638353154" />
+      <entry key="S5" value="5.202278545711893" />
+      <entry key="S10" value="5.665653100165239" />
+      <entry key="S30" value="7.081103426108961" />
+      <entry key="S60" value="8.814746013149243" />
+      <entry key="M2" value="10.680303601840851" />
+      <entry key="M5" value="14.377781306798244" />
+      <entry key="M10" value="25.336893636116265" />
+      <entry key="M15" value="38.041278202252926" />
+      <entry key="M30" value="68.10283104463456" />
+      <entry key="H1" value="111.07647048163722" />
+      <entry key="H2" value="199.0967937306526" />
+      <entry key="H4" value="370.56250398398726" />
+      <entry key="D1" value="1200.2032713150782" />
+      <entry key="W1" value="1675.6971827323978" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3O9DTJaD2XlzgAg9R8WDh9w2Xjg" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Experimental.executor": "Run",
+    "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
+    "DefaultHtmlFileTemplate": "HTML File",
+    "HTTP Request.All in getAllBooks.executor": "Run",
+    "HTTP Request.generated-requests | #1.executor": "Run",
+    "HTTP Request.getAllBooks | GET request to example server.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.RestapiApplication.executor": "Run",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last.edited.regexp": "Sample Text",
+    "last_opened_file_path": "/home/kasperski/git/java/Web (http)/RestAPILibrarySystem",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/home/kasperski/git/java/swing/RestAPILibrarySystem/src/main/java/org/example/Main.java"
+  }
+}]]></component>
+  <component name="RunDashboard">
+    <option name="configurationStatuses">
+      <map>
+        <entry key="HttpClient.HttpRequestRunConfigurationType">
+          <value>
+            <map>
+              <entry key="All in getAllBooks" value="STOPPED" />
+              <entry key="getAllBooks | GET request to example server" value="STOPPED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.RestapiApplication">
+    <configuration name="All in getAllBooks" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" path="$PROJECT_DIR$/src/main/resources/reqests/getAllBooks.http">
+      <method v="2" />
+    </configuration>
+    <configuration name="getAllBooks | GET request to example server" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/src/main/resources/reqests/getAllBooks.http" executionIdentifier="GET request to example server" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="RestapiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="RestAPILibrarySystem" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.restapi.RestapiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="HTTP Request.getAllBooks | GET request to example server" />
+        <item itemvalue="HTTP Request.All in getAllBooks" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="01628ccc-0c0b-4c32-90d1-258fa9145baa" name="Changes" comment="" />
+      <created>1798546896450</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798546896450</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/example/Main.java</url>
+          <line>13</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/example/restapi/model/User.java</url>
+          <line>2</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
