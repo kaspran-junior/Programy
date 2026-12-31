@@ -5,6 +5,7 @@ import com.example.restapi.model.User;
 import com.example.restapi.repository.BookRepository;
 import com.example.restapi.repository.UserRepository;
 import com.example.restapi.status.BookStatus;
+import io.micrometer.common.lang.NonNullApi;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.HttpStatus;
@@ -158,7 +159,7 @@ public class BookController {
                 book.get().setStatus(BookStatus.AVALIABLE);
                 return new ResponseEntity<>("Książka " + book.get().getName() +
                         " (id: " + bookId + ") została zwrócona poprawnie przez " +
-                        userRepository.findById(book.get().getOwner()).get().getNazwaKonta() , HttpStatus.OK);
+                        userRepository.findById(book.get().getOwner()).get().getAcName() , HttpStatus.OK);
             }else{
                 return new ResponseEntity<>("Nie można zwrócić książki",HttpStatus.BAD_REQUEST);
             }
@@ -175,8 +176,8 @@ public class BookController {
         String email = map.get("email");
         String nazwaKonta = map.get("acName");
 
-        if(userRepository.existsByNazwaKonta(nazwaKonta)){
-            return new ResponseEntity<>("Tak nazwa konta już istnieje",HttpStatus.BAD_REQUEST);
+        if(userRepository.existsByAcName(nazwaKonta)){
+            return new ResponseEntity<>("Ta nazwa konta już istnieje",HttpStatus.BAD_REQUEST);
         }
 
         if(map.get("limit").matches(".*\\D.*")){
@@ -187,18 +188,41 @@ public class BookController {
             return new ResponseEntity<>("Imie ani nazwisko nie mogą mieć cyfr ani znaków specjalnych",HttpStatus.BAD_REQUEST);
         }
         User userToSave = new User();
+        userToSave.setAcName(nazwaKonta);
         userToSave.setName(name);
         userToSave.setLastname(lastname);
         userToSave.setLimit(limit);
         userToSave.setEmail(email);
         userToSave.setWypo(0);
-        userToSave.setNazwaKonta(nazwaKonta);
+
 
         userRepository.save(userToSave);
 
         return new ResponseEntity<>("Poprawie dodano nowego użytkownika",HttpStatus.CREATED);
     }
 
+    @GetMapping("/getAllUsers")
+    public ResponseEntity<?> getAllUsers(){
+        List<User> users = userRepository.findAll();
+
+        if(users.isEmpty()){
+            return new ResponseEntity<>("Niw ma żadnych użytkowników",HttpStatus.NOT_FOUND);
+        }else{
+            return new ResponseEntity<>(users,HttpStatus.OK);
+        }
+    }
+
+    @DeleteMapping("/deleteUser/{userId}")
+    public ResponseEntity<?> deleteUser(@PathVariable String userId){
+        Optional<User> user = userRepository.findById(userId);
+
+        if(user.isPresent()){
+            userRepository.deleteById(userId);
+            return new ResponseEntity<>("Poprawnie usunięto użytkownika",HttpStatus.OK);
+        }else{
+            return new ResponseEntity<>("Nie znaleziona użytkownika",HttpStatus.NOT_FOUND);
+        }
+    }
 }
 
 

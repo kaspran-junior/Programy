@@ -1,11 +1,10 @@
 package com.example.restapi.model;
 
-import com.example.restapi.status.BookStatus;
+import com.fasterxml.jackson.annotation.JsonPropertyOrder;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 import lombok.Setter;
-import lombok.extern.apachecommons.CommonsLog;
 
 import java.util.UUID;
 
@@ -14,10 +13,19 @@ import java.util.UUID;
 @Getter
 @Setter
 @RequiredArgsConstructor
+@JsonPropertyOrder({
+        "id",
+        "acName",
+        "name",
+        "lastname",
+        "email",
+        "limit",
+        "wypo",
+})
 public class User {
     @Id
     @Column(name = "id")
-    private String  id = UUID.randomUUID().toString();
+    private String id = UUID.randomUUID().toString();
 
     @Column(name = "name")
     private String name;
@@ -34,7 +42,6 @@ public class User {
     @Column(name = "wypozyczone")
     private int wypo;
 
-    @Column(name = "nazwKonta")
-    private String nazwaKonta;
-
+    @Column(name = "acNAme")
+    private String acName;
 }

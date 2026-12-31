@@ -1,6 +1,7 @@
 package com.example.restapi.model;
 
 import com.example.restapi.status.BookStatus;
+import com.fasterxml.jackson.annotation.JsonPropertyOrder;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
@@ -13,6 +14,13 @@ import java.util.UUID;
 @Getter
 @Setter
 @RequiredArgsConstructor
+@JsonPropertyOrder({
+        "id",
+        "name",
+        "author",
+        "status",
+        "owner"
+})
 public class Book {
 
     @Id

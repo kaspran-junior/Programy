@@ -14,5 +14,5 @@ public interface UserRepository  extends JpaRepository<User,String> {
     @Override
     Optional<User> findById(String id);
 
-    boolean existsByNazwaKonta(String nazwaKonta);
+    boolean existsByAcName(String acNAme);
 }
