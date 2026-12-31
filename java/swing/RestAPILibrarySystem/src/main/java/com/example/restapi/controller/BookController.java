@@ -5,6 +5,8 @@ import com.example.restapi.model.Book;
 import com.example.restapi.model.User;
 import com.example.restapi.repository.BookRepository;
 import com.example.restapi.repository.UserRepository;
+import com.example.restapi.service.BookService;
+import com.example.restapi.service.UserService;
 import com.example.restapi.status.BookStatus;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -23,60 +25,41 @@ import java.util.Optional;
 @RequiredArgsConstructor
 public class BookController {
 
-    private final BookRepository bookRepository;
-    private final UserRepository userRepository;
+    private final BookService bookService;
+    private final UserService userService;
 
     @GetMapping("/{bookId}")
     public ResponseEntity<?> getBooks(@PathVariable String bookId) {
-        Optional<Book> book = bookRepository.findById(bookId);
-
-        if (book.isPresent()) {
-            return new ResponseEntity<>(book.get(), HttpStatus.OK);
-        } else {
-            return new ResponseEntity<>("Nie ma książki o tym id", HttpStatus.NOT_FOUND);
-        }
+        return new ResponseEntity<>(bookService.getBook(bookId),HttpStatus.OK);
     }
 
     @GetMapping
     public ResponseEntity<?> getAllBooks() {
-        List<Book> book = bookRepository.findAll();
-
-        if (book.isEmpty()) {
-            return new ResponseEntity<>("Nie ma żadnych książek", HttpStatus.NOT_FOUND);
-        }
-
-        return new ResponseEntity<>(book, HttpStatus.OK);
+        return new ResponseEntity<>(bookService.getAllBooks(), HttpStatus.OK);
     }
 
     @PostMapping
     public ResponseEntity<?> addBook(@RequestBody Book book) {
-        Book savedBook = bookRepository.save(book);
-        return new ResponseEntity<>(savedBook, HttpStatus.CREATED);
+        return bookService.addBook(book);
     }
 
     @DeleteMapping("/{bookId}")
     public ResponseEntity<?> deleteBookPerId(@PathVariable String bookId) {
-        Optional<Book> book = bookRepository.findById(bookId);
-
+        Optional<Book> book = bookService.getBookRepository().findById(bookId);
         if (book.isEmpty()) {
             return new ResponseEntity<>("Nie ma książki o tym id", HttpStatus.NOT_FOUND);
         }
-
-        bookRepository.deleteById(bookId);
-
+        bookService.getBookRepository().deleteById(bookId);
         return new ResponseEntity<>(book.get(), HttpStatus.OK);
     }
 
     @DeleteMapping
     public ResponseEntity<?> deleteAllBooks() {
-        List<Book> books = bookRepository.findAll();
-
+        List<Book> books = bookService.getBookRepository().findAll();
         if (books.isEmpty()) {
             return new ResponseEntity<>("Nie ma żadnych książek", HttpStatus.NOT_FOUND);
         }
-
-        bookRepository.deleteAll();
-
+        bookService.getBookRepository().deleteAll();
         return new ResponseEntity<>(books, HttpStatus.OK);
     }
 
@@ -85,7 +68,7 @@ public class BookController {
             @PathVariable String bookId,
             @RequestBody Map<String, BookStatus> body) {
 
-        Optional<Book> optionalBook = bookRepository.findById(bookId);
+        Optional<Book> optionalBook = bookService.getBookRepository().findById(bookId);
 
         if (optionalBook.isEmpty()) {
             return new ResponseEntity<>("Nie ma książki o tym id", HttpStatus.NOT_FOUND);
@@ -100,7 +83,7 @@ public class BookController {
         Book bookToUpdate = optionalBook.get();
         bookToUpdate.setStatus(newStatus);
 
-        bookRepository.save(bookToUpdate);
+        bookService.getBookRepository().save(bookToUpdate);
 
         return new ResponseEntity<>("Poprawnie zmieniono status", HttpStatus.OK);
     }
@@ -133,8 +116,8 @@ public class BookController {
                         HttpStatus.BAD_REQUEST);
             }
 
-            Optional<Book> book = bookRepository.findById(id);
-            Optional<User> user = userRepository.findById(userId);
+            Optional<Book> book = bookService.getBookRepository().findById(id);
+            Optional<User> user = userService.getUserRepository().findById(userId);
 
             if (book.isEmpty()) {
                 return new ResponseEntity<>("Nie ma książki o tym id", HttpStatus.NOT_FOUND);
@@ -156,8 +139,8 @@ public class BookController {
 
                 user.get().setWypo(user.get().getWypo() + 1);
 
-                bookRepository.save(book.get());
-                userRepository.save(user.get());
+                bookService.getBookRepository().save(book.get());
+                userService.getUserRepository().save(user.get());
 
                 return new ResponseEntity<>(
                         "Książka " + book.get().getName() +
@@ -177,7 +160,7 @@ public class BookController {
     @PostMapping("/returnBook/{bookId}")
     public ResponseEntity<?> returnBook(@PathVariable String bookId) {
 
-        Optional<Book> book = bookRepository.findById(bookId);
+        Optional<Book> book = bookService.getBookRepository().findById(bookId);
 
         if (book.isEmpty()) {
             return new ResponseEntity<>("Nie ma książki o tym id", HttpStatus.NOT_FOUND);
@@ -190,7 +173,7 @@ public class BookController {
         // Pobieramy poprzedniego właściciela przed zmianą
         String ownerId = book.get().getOwner();
 
-        Optional<User> user = userRepository.findById(ownerId);
+        Optional<User> user = userService.getUserRepository().findById(ownerId);
 
         String userName = "Nieznany użytkownik";
 
@@ -202,13 +185,13 @@ public class BookController {
                 user.get().setWypo(user.get().getWypo() - 1);
             }
 
-            userRepository.save(user.get());
+            userService.getUserRepository().save(user.get());
         }
 
         book.get().setOwner("Biblioteka");
         book.get().setStatus(BookStatus.AVALIABLE);
 
-        bookRepository.save(book.get());
+        bookService.getBookRepository().save(book.get());
 
         return new ResponseEntity<>(
                 "Książka " + book.get().getName() +
