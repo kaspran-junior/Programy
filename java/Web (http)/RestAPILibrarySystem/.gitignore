@@ -37,3 +37,17 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+dataBase.mv.db
+dataBase.trace.db
+# H2 database
+dataBase.mv.db
+dataBase.trace.db
+dataBase.lock.db
+
+# Maven
+target/
+
+# IDE
+.idea/
+*.iml
