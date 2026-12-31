@@ -57,113 +57,12 @@ public class BookController {
 
     @PostMapping("/borrow")
     public ResponseEntity<?> borrow(@RequestBody Map<String, String> map) {
-
-        String id = map.get("id");
-        String timeString = map.get("time");
-        String userId = map.get("userId");
-
-        if (id == null || id.isBlank()) {
-            return new ResponseEntity<>("Podaj id", HttpStatus.BAD_REQUEST);
-        }
-
-        if (timeString == null || timeString.isBlank()) {
-            return new ResponseEntity<>("Podaj czas na który chcesz wypożyczyć książkę",
-                    HttpStatus.BAD_REQUEST);
-        }
-
-        if (userId == null || userId.isBlank()) {
-            return new ResponseEntity<>("Podaj nazwę użytkownika", HttpStatus.BAD_REQUEST);
-        }
-
-        try {
-            int time = Integer.parseInt(timeString);
-
-            if (time < 1) {
-                return new ResponseEntity<>("Czas wypożyczenia musi być dodatni",
-                        HttpStatus.BAD_REQUEST);
-            }
-
-            Optional<Book> book = bookService.getBookRepository().findById(id);
-            Optional<User> user = userService.getUserRepository().findById(userId);
-
-            if (book.isEmpty()) {
-                return new ResponseEntity<>("Nie ma książki o tym id", HttpStatus.NOT_FOUND);
-            }
-
-            if (user.isEmpty()) {
-                return new ResponseEntity<>("Nie ma takiego użytkownika", HttpStatus.NOT_FOUND);
-            }
-
-            if (user.get().getWypo() >= user.get().getLimit()) {
-                return new ResponseEntity<>("Użytkownik wykorzystał swój limit książek",
-                        HttpStatus.BAD_REQUEST);
-            }
-
-            if (book.get().getStatus() == BookStatus.AVALIABLE) {
-                book.get().setOwner(userId);
-                book.get().setStatus(BookStatus.BORROWED);
-                book.get().setReturn_time(LocalDate.now().plusDays(time));
-
-                user.get().setWypo(user.get().getWypo() + 1);
-
-                bookService.getBookRepository().save(book.get());
-                userService.getUserRepository().save(user.get());
-
-                return new ResponseEntity<>(
-                        "Książka " + book.get().getName() +
-                                " (id: " + id + ") została wypożyczona poprawnie na " +
-                                time + " dni dla użytkownika " + user.get().getAcName(),
-                        HttpStatus.OK);
-
-            } else {
-                return new ResponseEntity<>("Ta książka jest zajęta", HttpStatus.BAD_REQUEST);
-            }
-
-        } catch (NumberFormatException e) {
-            return new ResponseEntity<>("Podaj poprawny format czasu", HttpStatus.BAD_REQUEST);
-        }
+        return new ResponseEntity<>(bookService.borrow(map),HttpStatus.OK);
     }
+
 
     @PostMapping("/returnBook/{bookId}")
     public ResponseEntity<?> returnBook(@PathVariable String bookId) {
-
-        Optional<Book> book = bookService.getBookRepository().findById(bookId);
-
-        if (book.isEmpty()) {
-            return new ResponseEntity<>("Nie ma książki o tym id", HttpStatus.NOT_FOUND);
-        }
-
-        if (book.get().getStatus() != BookStatus.BORROWED) {
-            return new ResponseEntity<>("Nie można zwrócić książki", HttpStatus.BAD_REQUEST);
-        }
-
-        // Pobieramy poprzedniego właściciela przed zmianą
-        String ownerId = book.get().getOwner();
-
-        Optional<User> user = userService.getUserRepository().findById(ownerId);
-
-        String userName = "Nieznany użytkownik";
-
-        if (user.isPresent()) {
-            userName = user.get().getAcName();
-
-            // Zmniejszamy licznik wypożyczonych książek
-            if (user.get().getWypo() > 0) {
-                user.get().setWypo(user.get().getWypo() - 1);
-            }
-
-            userService.getUserRepository().save(user.get());
-        }
-
-        book.get().setOwner("Biblioteka");
-        book.get().setStatus(BookStatus.AVALIABLE);
-
-        bookService.getBookRepository().save(book.get());
-
-        return new ResponseEntity<>(
-                "Książka " + book.get().getName() +
-                        " (id: " + bookId + ") została zwrócona poprawnie przez " +
-                        userName,
-                HttpStatus.OK);
+        return new ResponseEntity<>(bookService.returnBook(bookId),HttpStatus.OK);
     }
 }

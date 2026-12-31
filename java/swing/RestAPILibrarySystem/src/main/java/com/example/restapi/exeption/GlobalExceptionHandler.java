@@ -8,13 +8,18 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 @RestControllerAdvice
 public class GlobalExceptionHandler {
-    @ExceptionHandler(BookNotFoundException.class)
-    public ResponseEntity<?> handleBookNotFound(BookNotFoundException e){
+    @ExceptionHandler(ObjectNotFoundException.class)
+    public ResponseEntity<?> handleBookNotFound(ObjectNotFoundException e){
         return new ResponseEntity<>(e.getMessage(), HttpStatus.NOT_FOUND);
     }
 
-    @ExceptionHandler(IllegalBookArgumentException.class)
-    public ResponseEntity<?> handleIllegalArgument(IllegalBookArgumentException e){
+    @ExceptionHandler(IllegalObjectArgumentException.class)
+    public ResponseEntity<?> handleIllegalArgument(IllegalObjectArgumentException e){
         return new ResponseEntity<>(e.getMessage(),HttpStatus.BAD_REQUEST);
+    }
+
+    @ExceptionHandler(LengthRequiredException.class)
+    public ResponseEntity<?> handleLengthRequired(LengthRequiredException e){
+        return new ResponseEntity<>(e.getMessage(),HttpStatus.LENGTH_REQUIRED);
     }
 }
