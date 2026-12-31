@@ -40,52 +40,19 @@ public class BookController {
 
     @PostMapping
     public ResponseEntity<?> addBook(@RequestBody Book book) {
-        return bookService.addBook(book);
+        return new ResponseEntity<>(bookService.addBook(book),HttpStatus.OK);
     }
 
     @DeleteMapping("/{bookId}")
     public ResponseEntity<?> deleteBookPerId(@PathVariable String bookId) {
-        Optional<Book> book = bookService.getBookRepository().findById(bookId);
-        if (book.isEmpty()) {
-            return new ResponseEntity<>("Nie ma książki o tym id", HttpStatus.NOT_FOUND);
-        }
-        bookService.getBookRepository().deleteById(bookId);
-        return new ResponseEntity<>(book.get(), HttpStatus.OK);
+        return new ResponseEntity<>(bookService.deleteBook(bookId),HttpStatus.OK);
     }
 
-    @DeleteMapping
-    public ResponseEntity<?> deleteAllBooks() {
-        List<Book> books = bookService.getBookRepository().findAll();
-        if (books.isEmpty()) {
-            return new ResponseEntity<>("Nie ma żadnych książek", HttpStatus.NOT_FOUND);
-        }
-        bookService.getBookRepository().deleteAll();
-        return new ResponseEntity<>(books, HttpStatus.OK);
-    }
-
-    @PatchMapping("/{bookId}")
+    @PatchMapping("/{bookId}/{status}")
     public ResponseEntity<?> changeStatusPerId(
-            @PathVariable String bookId,
-            @RequestBody Map<String, BookStatus> body) {
+            @PathVariable String bookId, @PathVariable BookStatus status) {
 
-        Optional<Book> optionalBook = bookService.getBookRepository().findById(bookId);
-
-        if (optionalBook.isEmpty()) {
-            return new ResponseEntity<>("Nie ma książki o tym id", HttpStatus.NOT_FOUND);
-        }
-
-        BookStatus newStatus = body.get("status");
-
-        if (newStatus == null) {
-            return new ResponseEntity<>("Brak pola status", HttpStatus.BAD_REQUEST);
-        }
-
-        Book bookToUpdate = optionalBook.get();
-        bookToUpdate.setStatus(newStatus);
-
-        bookService.getBookRepository().save(bookToUpdate);
-
-        return new ResponseEntity<>("Poprawnie zmieniono status", HttpStatus.OK);
+        return new ResponseEntity<>(bookService.changeStatus(bookId, status), HttpStatus.OK);
     }
 
     @PostMapping("/borrow")
