@@ -2,6 +2,7 @@ package com.example.restapi.controller;
 
 import com.example.restapi.model.User;
 import com.example.restapi.repository.UserRepository;
+import com.example.restapi.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -17,10 +18,11 @@ import java.util.Optional;
 public class UserController {
 
     private final UserRepository userRepository;
+    private final UserService userService;
 
     @PostMapping("/addUser")
     public ResponseEntity<?> addUser(@RequestBody Map<String, String> map) {
-
+        return new ResponseEntity<>(userService.addUser(map),HttpStatus.OK);
     }
 
     @GetMapping
