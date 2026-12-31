@@ -7,6 +7,8 @@ import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 import lombok.Setter;
 
+import java.time.LocalDate;
+import java.util.Date;
 import java.util.UUID;
 
 @Entity
@@ -39,4 +41,7 @@ public class Book {
 
     @Column(name = "owner")
     private String owner;
+
+    @Column(name = "return_time")
+    private LocalDate return_time;
 }
