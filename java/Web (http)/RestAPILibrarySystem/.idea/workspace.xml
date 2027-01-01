@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="01628ccc-0c0b-4c32-90d1-258fa9145baa" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseLocalColorSettings">
+    <colors>
+      <entry key="588548da-6f4b-4bda-80d3-d027ba128a97" value="" />
+    </colors>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Interface" />
+        <option value="HTML File" />
+        <option value="HTTP Request" />
+        <option value="Exception" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="HttpClientOnboardingState">{
+  &quot;isOnboardingCommentShown&quot;: true
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="6.764823218061012E-5" />
+      <entry key="MS500" value="0.2536949531841531" />
+      <entry key="S2" value="1.2456261458286624" />
+      <entry key="S5" value="2.1949636483753685" />
+      <entry key="S10" value="3.2269887413692815" />
+      <entry key="S30" value="4.726430171088496" />
+      <entry key="S60" value="5.30292827023002" />
+      <entry key="M2" value="5.70856546255614" />
+      <entry key="M5" value="10.891817475684432" />
+      <entry key="M10" value="28.42212362521265" />
+      <entry key="M15" value="44.94150942580673" />
+      <entry key="M30" value="78.78945554370755" />
+      <entry key="H1" value="116.7561787328997" />
+      <entry key="H2" value="175.90419883955255" />
+      <entry key="H4" value="282.9185622247647" />
+      <entry key="D1" value="805.5476300518782" />
+      <entry key="W1" value="1111.4698807060158" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000000000003493" />
+      <entry key="S60" value="1.000001771488701" />
+      <entry key="M2" value="1.004671191316457" />
+      <entry key="M5" value="1.6079071012203832" />
+      <entry key="M10" value="4.874338145481575" />
+      <entry key="M15" value="9.498916425424515" />
+      <entry key="M30" value="23.925952541122857" />
+      <entry key="H1" value="46.444708324272405" />
+      <entry key="H2" value="85.68053132851173" />
+      <entry key="H4" value="156.1379410042576" />
+      <entry key="D1" value="478.338645569173" />
+      <entry key="W1" value="659.4101313505465" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="9.693630338282814E-4" />
+      <entry key="MS500" value="0.49760775312935207" />
+      <entry key="S2" value="1.9472309728572395" />
+      <entry key="S5" value="3.062208553076063" />
+      <entry key="S10" value="4.157856257212577" />
+      <entry key="S30" value="5.702631926910206" />
+      <entry key="S60" value="6.290920143929782" />
+      <entry key="M2" value="6.7071021709452365" />
+      <entry key="M5" value="12.49182972902509" />
+      <entry key="M10" value="33.27824153251515" />
+      <entry key="M15" value="54.41574375517161" />
+      <entry key="M30" value="102.68430474598215" />
+      <entry key="H1" value="163.16593442514838" />
+      <entry key="H2" value="261.5402699661164" />
+      <entry key="H4" value="439.0076850210403" />
+      <entry key="D1" value="1283.857925512283" />
+      <entry key="W1" value="1770.8743386057658" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3O9DTJaD2XlzgAg9R8WDh9w2Xjg" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Experimental.executor": "Run",
+    "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
+    "DefaultHtmlFileTemplate": "HTML File",
+    "HTTP Request.All in getAllBooks.executor": "Run",
+    "HTTP Request.generated-requests | #1.executor": "Run",
+    "HTTP Request.getAllBooks | GET request to example server.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.RestapiApplication.executor": "Run",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last.edited.regexp": "Sample Text",
+    "last_opened_file_path": "/home/kasperski/git/java/Web-http/RestAPILibrarySystem",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/home/kasperski/git/java/swing/RestAPILibrarySystem/src/main/java/org/example/Main.java"
+  }
+}]]></component>
+  <component name="RunDashboard">
+    <option name="configurationStatuses">
+      <map>
+        <entry key="HttpClient.HttpRequestRunConfigurationType">
+          <value>
+            <map>
+              <entry key="All in getAllBooks" value="STOPPED" />
+              <entry key="getAllBooks | GET request to example server" value="STOPPED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.RestapiApplication">
+    <configuration name="All in getAllBooks" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" path="$PROJECT_DIR$/src/main/resources/reqests/getAllBooks.http">
+      <method v="2" />
+    </configuration>
+    <configuration name="getAllBooks | GET request to example server" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/src/main/resources/reqests/getAllBooks.http" executionIdentifier="GET request to example server" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="RestapiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <envs>
+        <env name="ADMIN_USERNAME" value="artur" />
+        <env name="ADMIN_PASSWORD" value="thunderbird#5090" />
+        <env name="H2_CONSOLE_ENABLED" value="true" />
+      </envs>
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="restapi" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.restapi.RestapiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="HTTP Request.All in getAllBooks" />
+      <item itemvalue="HTTP Request.getAllBooks | GET request to example server" />
+      <item itemvalue="Spring Boot.RestapiApplication" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="HTTP Request.getAllBooks | GET request to example server" />
+        <item itemvalue="HTTP Request.All in getAllBooks" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="01628ccc-0c0b-4c32-90d1-258fa9145baa" name="Changes" comment="" />
+      <created>1798546896450</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798546896450</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/example/Main.java</url>
+          <line>13</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/example/restapi/model/User.java</url>
+          <line>2</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
