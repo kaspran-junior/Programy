@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a2b">
+  <meta name="description" content="Library — nowoczesny panel zarządzania biblioteką.">
+  <title>Library — Panel biblioteki</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/app.css">
+  <script src="/js/config.js" defer></script>
+  <script src="/js/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="Library — strona główna">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M5.5 7.7c4.2-1.6 7.7-.8 10.5 1.4v17c-2.8-2.2-6.3-3-10.5-1.4V7.7Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M26.5 7.7c-4.2-1.6-7.7-.8-10.5 1.4v17c2.8-2.2 6.3-3 10.5-1.4V7.7Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 12.2c1.7-.3 3.2 0 4.5.8M22 12.2c-1.7-.3-3.2 0-4.5.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-name">library<span>.</span></span>
+      </a>
+
+      <div class="sidebar-label">MENU GŁÓWNE</div>
+      <nav class="main-nav" aria-label="Menu główne">
+        <a class="nav-link is-active" href="#overview" data-nav="overview">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="4" rx="1.5"/><rect x="13.5" y="10.5" width="7" height="10" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
+          <span>Przegląd</span>
+        </a>
+        <a class="nav-link" href="#catalog" data-nav="catalog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z"/><path d="M4 5.5v16M8 7h8M8 11h7"/></svg>
+          <span>Katalog książek</span>
+          <span class="nav-count" id="navBookCount">—</span>
+        </a>
+        <a class="nav-link is-disabled" href="#" aria-disabled="true" data-coming-soon="Wypożyczenia">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M6.5 3.5v6M17.5 3.5v6M5 10h14v10H5z"/><path d="m9 15 2 2 4-4"/></svg>
+          <span>Wypożyczenia</span>
+          <span class="nav-soon">SOON</span>
+        </a>
+        <a class="nav-link is-disabled" href="#" aria-disabled="true" data-coming-soon="Czytelnicy">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20v-1.2A5.3 5.3 0 0 1 8.8 13.5h.4a5.3 5.3 0 0 1 5.3 5.3V20M16 5.2a3.1 3.1 0 0 1 0 5.9M17 14a4.8 4.8 0 0 1 3.5 4.6V20"/></svg>
+          <span>Czytelnicy</span>
+          <span class="nav-soon">SOON</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="sidebar-tip">
+          <div class="tip-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 14.2 9l5.8 2.2-5.8 2.2-2.2 5.8-2.2-5.8L4 11.2 9.8 9 12 3.5Z"/><path d="m19 16 .9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9L19 16Z"/></svg></div>
+          <p>Małe kroki,<br><strong>wielkie historie.</strong></p>
+          <span>Dbaj o swoją kolekcję każdego dnia.</span>
+        </div>
+        <div class="sidebar-user">
+          <div class="user-avatar">BK</div>
+          <div class="user-copy"><strong>Bibliotekarz</strong><span>Panel administratora</span></div>
+          <button class="icon-button user-more" type="button" aria-label="Opcje konta" title="Opcje konta"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="overview">
+      <header class="topbar">
+        <button class="mobile-menu icon-button" id="mobileMenuButton" type="button" aria-label="Otwórz menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        <div class="breadcrumbs"><span>Biblioteka</span><i>/</i><strong>Przegląd</strong></div>
+        <div class="topbar-right">
+          <div class="connection-pill" id="connectionPill" role="status" aria-live="polite"><span class="status-dot"></span><span id="connectionText">Łączenie z API…</span></div>
+          <span class="topbar-date" id="todayLabel"></span>
+          <div class="topbar-avatar" aria-label="Profil bibliotekarza">BK</div>
+        </div>
+      </header>
+
+      <div class="page-wrap">
+        <section class="welcome-section" aria-labelledby="pageTitle">
+          <div class="welcome-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> TWOJA PRZESTRZEŃ DO CZYTANIA</div>
+            <h1 id="pageTitle">Witaj w swojej<br><em>bibliotece.</em></h1>
+            <p>Wszystkie książki, czytelnicy i historie w jednym miejscu. Dobrze Cię widzieć!</p>
+            <div class="welcome-actions">
+              <button class="button button-primary" id="addBookButton" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Dodaj książkę</button>
+              <a class="text-link" href="#catalog">Przejdź do katalogu <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="welcome-art" aria-hidden="true">
+            <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+            <div class="art-spark spark-one">✳</div><div class="art-spark spark-two">✦</div>
+            <div class="book-stack book-back"><span></span></div>
+            <div class="book-stack book-middle"><span></span></div>
+            <div class="book-stack book-front"><span></span></div>
+            <div class="art-note"><span>✦</span> Każda książka<br>to nowy świat.</div>
+          </div>
+        </section>
+
+        <section class="stats-grid" aria-label="Statystyki biblioteki">
+          <article class="stat-card stat-total">
+            <div class="stat-top"><span>Wszystkie książki</span><span class="stat-icon"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z"/><path d="M4 5.5v16M8 7h8"/></svg></span></div>
+            <div class="stat-value" id="totalBooks">—</div><div class="stat-foot"><span class="stat-mark mark-blue"></span> Pozycje w katalogu</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Dostępne</span><span class="stat-icon icon-mint"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7"/></svg></span></div>
+            <div class="stat-value" id="availableBooks">—</div><div class="stat-foot"><span class="stat-mark mark-mint"></span> Gotowe do wypożyczenia</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Wypożyczone</span><span class="stat-icon icon-peach"><svg viewBox="0 0 24 24"><path d="M4 7h13a3 3 0 0 1 3 3v7M16 13l4 4 4-4"/><path d="M4 4v13a3 3 0 0 0 3 3h7"/></svg></span></div>
+            <div class="stat-value" id="borrowedBooks">—</div><div class="stat-foot"><span class="stat-mark mark-peach"></span> Poza biblioteką</div>
+          </article>
+          <article class="stat-card stat-highlight">
+            <div class="stat-top"><span>Różnorodność</span><span class="stat-icon icon-lilac"><svg viewBox="0 0 24 24"><path d="M12 3.5v17M3.5 12h17M6 6l12 12M18 6 6 18"/></svg></span></div>
+            <div class="stat-value" id="authorCount">—</div><div class="stat-foot"><span class="stat-mark mark-lilac"></span> Autorzy w kolekcji</div>
+          </article>
+        </section>
+
+        <section class="catalog-section" id="catalog" aria-labelledby="catalogTitle">
+          <div class="section-heading">
+            <div><div class="eyebrow"><span class="eyebrow-line"></span> ODKRYWAJ I ZARZĄDZAJ</div><h2 id="catalogTitle">Twoja kolekcja<span>.</span></h2><p class="section-subtitle">Wszystko, co warto mieć pod ręką.</p></div>
+            <button class="button button-outline" id="catalogAddButton" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Nowa książka</button>
+          </div>
+
+          <div class="catalog-toolbar">
+            <div class="filter-tabs" role="group" aria-label="Filtruj książki">
+              <button class="filter-tab is-selected" type="button" data-filter="all">Wszystkie <span id="allCount">0</span></button>
+              <button class="filter-tab" type="button" data-filter="available">Dostępne</button>
+              <button class="filter-tab" type="button" data-filter="borrowed">Wypożyczone</button>
+            </div>
+            <div class="catalog-tools">
+              <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><input id="searchInput" type="search" placeholder="Szukaj tytułu lub autora…" autocomplete="off"><kbd>⌘ K</kbd></label>
+              <label class="sort-select"><span class="sr-only">Sortuj książki</span><select id="sortSelect"><option value="recent">Najnowsze</option><option value="title">Tytuł A–Z</option><option value="author">Autor A–Z</option></select><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></label>
+            </div>
+          </div>
+
+          <div class="catalog-meta"><span id="resultsLabel">Ładowanie katalogu…</span><span class="view-label"><span class="view-dot"></span> Widok siatki</span></div>
+          <div class="books-grid" id="booksGrid" aria-live="polite" aria-busy="true"></div>
+          <div class="empty-state" id="emptyState" hidden><div class="empty-illustration"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 13a5 5 0 0 1 5-5h35v43H17a5 5 0 0 0-5 5V13Z"/><path d="M12 13v43M23 20h18M23 28h13"/></svg></div><h3>Nie znaleziono książek</h3><p>Spróbuj zmienić wyszukiwanie albo dodaj nową pozycję do katalogu.</p><button class="button button-primary" id="emptyAddButton" type="button">Dodaj pierwszą książkę</button></div>
+          <div class="catalog-footer"><span id="footerCount">—</span><span>Stworzone z myślą o miłośnikach książek <b>♥</b></span></div>
+        </section>
+        <footer class="page-footer"><span>© <span id="yearNow"></span> Library. Panel zarządzania biblioteką.</span><span>Prosto. Przejrzyście. Po Twojemu.</span></footer>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="bookModal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header"><div><div class="eyebrow"><span class="eyebrow-line"></span> KATALOG BIBLIOTEKI</div><h2 id="modalTitle">Dodaj książkę<span>.</span></h2><p>Uzupełnij informacje o nowej pozycji.</p></div><button class="icon-button modal-close" id="closeModalButton" type="button" aria-label="Zamknij okno"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+      <form id="bookForm">
+        <div class="form-field"><label for="bookTitle">Tytuł książki <span>*</span></label><input id="bookTitle" name="title" type="text" placeholder="np. Wiedźmin: Ostatnie życzenie" required maxlength="180"></div>
+        <div class="form-row"><div class="form-field"><label for="bookAuthor">Autor <span>*</span></label><input id="bookAuthor" name="author" type="text" placeholder="np. Andrzej Sapkowski" required maxlength="120"></div><div class="form-field"><label for="bookIsbn">ISBN</label><input id="bookIsbn" name="isbn" type="text" placeholder="978-83-..." maxlength="24"></div></div>
+        <div class="form-row"><div class="form-field"><label for="bookGenre">Gatunek</label><select id="bookGenre" name="genre"><option value="Literatura piękna">Literatura piękna</option><option value="Fantasy">Fantasy</option><option value="Science fiction">Science fiction</option><option value="Kryminał">Kryminał</option><option value="Popularnonaukowa">Popularnonaukowa</option><option value="Historia">Historia</option><option value="Inne">Inne</option></select></div><div class="form-field"><label for="bookYear">Rok wydania</label><input id="bookYear" name="year" type="number" min="1000" max="2100" placeholder="np. 2024"></div></div>
+        <div class="form-note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>Książka zostanie dodana do katalogu jako dostępna.</span></div>
+        <div class="modal-actions"><button class="button button-ghost" id="cancelModalButton" type="button">Anuluj</button><button class="button button-primary" id="saveBookButton" type="submit">Zapisz książkę <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div>
+      </form>
+    </section>
+  </div>
+
+  <div class="modal-backdrop" id="detailsModal" hidden>
+    <section class="modal details-modal" role="dialog" aria-modal="true" aria-labelledby="detailsTitle">
+      <button class="icon-button modal-close details-close" id="closeDetailsButton" type="button" aria-label="Zamknij okno"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      <div id="bookDetailsContent"></div>
+    </section>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+  <div class="sidebar-scrim" id="sidebarScrim"></div>
+</body>
+</html>
